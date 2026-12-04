@@ -1,5 +1,89 @@
 [
  {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "New pick",
+  "m": "MOTHERSON entered your swing picks (score 71, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "New pick",
+  "m": "JSWSTEEL entered your swing picks (score 64, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "New pick",
+  "m": "ICICIBANK entered your swing picks (score 56, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "New pick",
+  "m": "KOTAKBANK entered your swing picks (score 54, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Checked against BSE: 13 match, 9 not tagged, 1 removed."
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Removed: PERSISTENT on 30 Nov: NSE 6441.50 vs BSE 6301.05, 2.2% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: HEROMOTOCO on 30 Nov: NSE 5732.00 vs BSE 5651.10, 1.4% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: MOTHERSON on 30 Nov: NSE 172.93 vs BSE 171.00, 1.1% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: ICICIBANK on 30 Nov: NSE 1685.10 vs BSE 1665.10, 1.2% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: ETERNAL on 30 Nov: NSE 381.80 vs BSE 377.10, 1.2% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: FEDERALBNK on 30 Nov: NSE 377.60 vs BSE 372.35, 1.4% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "Data check",
+  "m": "Kept without tag: TORNTPHARM on 30 Nov: NSE 5176.60 vs BSE 5099.00, 1.5% apart"
+ },
+ {
+  "t": "2026-12-05T02:48+05:30",
+  "d": "2026-12-04",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-03T20:59+05:30",
   "d": "2026-12-03",
   "k": "New pick",
@@ -154,89 +238,5 @@
   "d": "2026-12-02",
   "k": "News",
   "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "ADANIPOWER entered your swing picks (score 73, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "CIPLA entered your swing picks (score 72, Breakout with volume)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "FEDERALBNK entered your swing picks (score 66, Breakout with volume)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "HEROMOTOCO entered your swing picks (score 66, Breakout with volume)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "BHARTIARTL entered your swing picks (score 62, Near 20-day high)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "BAJAJ-AUTO entered your swing picks (score 60, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "ETERNAL entered your swing picks (score 60, Breakout with volume)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "New pick",
-  "m": "KOTAKBANK entered your swing picks (score 60, Breakout with volume)."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "Data check",
-  "m": "Checked against BSE: 12 match, 11 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "Data check",
-  "m": "Kept without tag: FEDERALBNK on 30 Nov: NSE 377.60 vs BSE 372.35, 1.4% apart"
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "Data check",
-  "m": "Kept without tag: HEROMOTOCO on 30 Nov: NSE 5732.00 vs BSE 5651.10, 1.4% apart"
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "Data check",
-  "m": "Kept without tag: BHARTIARTL on 30 Nov: NSE 2146.30 vs BSE 2115.55, 1.4% apart"
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "Data check",
-  "m": "Kept without tag: MOTHERSON on 30 Nov: NSE 172.93 vs BSE 171.00, 1.1% apart"
- },
- {
-  "t": "2026-12-01T08:55+05:30",
-  "d": "2026-11-30",
-  "k": "Data check",
-  "m": "Kept without tag: TORNTPHARM on 30 Nov: NSE 5176.60 vs BSE 5099.00, 1.5% apart"
  }
 ]
