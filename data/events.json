@@ -1,5 +1,47 @@
 [
  {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "New pick",
+  "m": "MOTHERSON entered your swing picks (score 69, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "New pick",
+  "m": "NAUKRI entered your swing picks (score 57, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "New pick",
+  "m": "INDIGO entered your swing picks (score 52, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "Warning",
+  "m": "INDIGO: DGCA imposes \u20b93.75 lakh penalty on IndiGo staff over maintenance audit lapses - Indian Aviation News Net"
+ },
+ {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "Data check",
+  "m": "Checked against BSE: 21 match, 2 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "Data check",
+  "m": "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart"
+ },
+ {
+  "t": "2026-12-09T05:22+05:30",
+  "d": "2026-12-08",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-08T08:14+05:30",
   "d": "2026-12-07",
   "k": "New pick",
@@ -196,47 +238,5 @@
   "d": "2026-12-02",
   "k": "New pick",
   "m": "MARICO entered your swing picks (score 74, Near 20-day high)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "New pick",
-  "m": "PAYTM entered your swing picks (score 66, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "New pick",
-  "m": "TITAN entered your swing picks (score 58, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "New pick",
-  "m": "IDFCFIRSTB entered your swing picks (score 55, Near 20-day high)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "New pick",
-  "m": "TRENT entered your swing picks (score 52, Breakout with volume)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "New pick",
-  "m": "HDFCBANK entered your swing picks (score 49, Near 20-day high)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "Data check",
-  "m": "Checked against BSE: 16 match, 7 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "Data check",
-  "m": "Kept without tag: HEROMOTOCO on 30 Nov: NSE 5732.00 vs BSE 5651.10, 1.4% apart"
  }
 ]

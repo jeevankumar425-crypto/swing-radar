@@ -1,102 +1,32 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "swing": [
   {
-   "symbol": "HEROMOTOCO",
-   "close": 5415.0,
-   "stop": 5285.0,
-   "target": 5911.18,
-   "score": 75,
+   "symbol": "MOTHERSON",
+   "close": 165.0,
+   "stop": 160.96,
+   "target": 181.95,
+   "score": 69,
    "parts": [
     100,
-    50,
-    100,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 49, volume 1.5x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Hero MotoCorp November 2026 Sales Decline 7.8% to 5.57 Lakh Units; VIDA Retail Registrations Surge 106% - Autopunditz",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fS3pJel8weTVRbmEwUWxFTjVKSGxlRjV6cnk1X2RRdHlmZEhBWUxJZGhBOGNMT3h1cFB5OURHamJDeGRDYXI3WWdKRmN6WVpOb1V2OHRFVkI0bU1GSjJ5UDhBX25QS0g5bVZ2WE5vdFg2UmI3?oc=5",
-     "source": "Autopunditz"
-    },
-    {
-     "title": "Hero MotoCorp November 2026 Sales: Exports, Domestic Volumes Decline - BikeAdvice",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdXA0VlNoZlY2QjgyY0lGdUNFNTVZRVBBOGpaTkc1LXgzckZuMHZnQVdPQnh6dG96OUFoWHZGTWhrWnhHbjdVMU9CeGZ4SzA5ZjRWU2ZyWnBtSmJtNGVIdzNoWWFrRkhkSmRCLVo1T1RnMWtGMGwyMjhic01XdWNTTzdnNm5EeDgwYl9mcERqMHhuVkk?oc=5",
-     "source": "BikeAdvice"
-    },
-    {
-     "title": "Hero MotoCorp Dispatches Fall 8% in November, Total FY27 Figures Up 12% - Autocar Professional",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkQyckZocnhQYXBsSFFMckRyaGQxaHBJQnZsVGFtendxaWdRVDZWQnF6a2l6QXE0aEc3Qnd2Vm12OWFuSTFnTl8tMmFmTW96TUFmNFpXVl9UUVJVRzBxUWJDVUFGYzZaVUVzYjd5U3lDem9Wd2hheFpfd3pHbVFHUlNZRXdLN3FUUTBxa3pUOFp1M0dIbUJ4YjZHZ1VEN3IzOVp4YTYzYm04Mk5BVVdmZW53TzJXRUZFcjBQa2NFQdIBxwFBVV95cUxNdHV3aGhDakU3TUUyajhGZkhUcUxGMkhyNmtqcDhPWG9yTDJkbS1HY2VDM2IxWlAxVjJfZWJZdFdacFA1ajlSWnl3bnc4Vk9PNGItZ1c5QlY3UnRUeDlicFh2WkJENVBmbVowT05kcUk1aENYcUp5TVI5UzZ3NjVjbmppTHpsZ1M2U2hVdEdRZ2FYQ0JqcjlaMWVYMWE3M01VLW0yNnhtR2pIck9TQmtsOUNIN3JyQ2J2d1k5WkxlLWladUZzcXdF?oc=5",
-     "source": "Autocar Professional"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "HCLTECH",
-   "close": 1512.0,
-   "stop": 1418.46,
-   "target": 1652.31,
-   "score": 66,
-   "parts": [
-    100,
-    87,
     25,
-    50
-   ],
-   "pattern": "Breakout with volume",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 66, volume 1.9x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "HCL Technologies Ltd Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UUHd4RmFzc3BDTkJBY3Y2RUpkby0wZ2RFU25sOG5CbU9FbFhWSW44WEZNbWRad05uSjNVdEVJMnhXbGd3cEt6RERPYXpGWE5HdTl3UC1aU0s0XzJtNmx1bVk3WlhEdGdVakFEVGxzMUtjT2c?oc=5",
-     "source": "BusinessLine"
-    },
-    {
-     "title": "HCL Technologies to attend Guggenheim and Investec investor events in Dec - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVNXalh2SkVaSmxuNldhd2tCLXEzUlVUNWVGdTFHSVcwOHlxdFU1bEdJVXNUYWwtS0dOTkxDMlVFQklWSXBJZzVkZ0xJYUR1a1lXak5PUm5NRWUyR0xQTVEzRW9wSXNnaml1X2RjNE1iRVdENlBBanRHOXk0LV9Pa0VQczQyZzJEa2U4SFpNLUxTY1lVakhJa0lfekJJdUtocHBfaEtOYTZCNVQwRTZoZnZNUG5JYlUxWjg2dQ?oc=5",
-     "source": "scanx.trade"
-    },
-    {
-     "title": "Nifty IT Jumps Nearly 3% in Early Trade as Infosys, Tech Mahindra, TCS and HCL Technologies Lead Gains - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xZkg2X1RvR0tJNi1USDhsckpJZmZxUDQ5V0kwY2stRlN6T0daSXhoaU93UDBjVjFOSXNkNkhhMmtCY1BrbTZVTnhRQ2V6YVNOeF9aVFRFUFAta0VPSVRrOEdUbkhmd1lZb003UGxKQUUzLTZGWnBHbw?oc=5",
-     "source": "Kotak Neo"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "TITAN",
-   "close": 4668.4,
-   "stop": 4538.0,
-   "target": 5035.77,
-   "score": 66,
-   "parts": [
     100,
-    22,
-    91,
     50
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 50, volume 0.7x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 51, volume 0.7x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "Titan Company redeems \u20b91,000 crore commercial papers - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ04zRF9SRHhjek44Rnpwam5jTVdZUGhWS29CQzJ2dURIaS1qNUdGR0VPM0pSWUVONjR5ZEI5Z051ZTRpWmFZSnJKMGhtOGs5Q2xjZU0tME5hU0ZXVklBZTNqaWwzMVpvNlhLcnlZT196Y2JSSXJybE95bjZRa3lsNzRMc21namFjaHctQ3o4d1dMU3JHMk15OXRubmZTbE1UUlU2VnJJWmxxQTdjNVZ3bw?oc=5",
-     "source": "scanx.trade"
+     "title": "MOTHERSON Outlook for the Week - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVUJ6NjNNczFMQ1RrSnE2clRTOHdPeS1RRXM1U0F3UU5PbS1SU29pUUJWemdveW5KTXZoVW5peG9mdDlvV1JtR3hudEVuTHp4SEN6b3JGd2F5R2d6YWNZQUxyc2NaNGpuOHc2Tw?oc=5",
+     "source": "Equitypandit"
     },
     {
-     "title": "Titan Company Ltd \u2013 Share Price, Fundamentals & Ratios - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfTG1VdnJFNUFUMHB6MjBjcnc3Q3AwUFl1UTBlSGV4MU9jSmM1cUJteUk4QUhkaEpLaHB3dk5VeHc1RkVGSk5CT0NyNnNnMHUwNm1xaXRxeUpnOE44cF96aWJZSWNPeGRyWnRv?oc=5",
-     "source": "Multibagg AI"
+     "title": "Samvardhana Motherson International (NSEI:MOTHERSON) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHN5RkNaby1fVzAtZThWWlNzd3k1ODJRMnQ2ekl4ZnJ2RDFJcElNNmJWaEtKcDlsWmNnUGVVRTB0LWN4RUVRVnBIOHFBTl9mLS1PRTlMM19PbDRnYmpRXzk4U3Q3QTJLYk5SOWNtdV9nc2U3dXF3VWZzYkNsdGtaTG5wMmVXcDVSZlJhX0tDc2ZBSGxLazRrZ0xweE03ZHc0V1ViYVRnT1prcE0?oc=5",
+     "source": "Simply Wall St"
     },
     {
      "title": "Titan, Samvardhana Motherson eye shorter-duration debt sales, say bankers - Business Standard",
@@ -107,55 +37,20 @@
    "flags": []
   },
   {
-   "symbol": "PERSISTENT",
-   "close": 6401.0,
-   "stop": 6100.5,
-   "target": 6983.0,
+   "symbol": "PAYTM",
+   "close": 1762.0,
+   "stop": 1695.5,
+   "target": 1971.38,
    "score": 65,
    "parts": [
     100,
-    86,
-    47,
-    26
-   ],
-   "pattern": "Breakout with volume",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 63, volume 1.7x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Nifty IT Falls Over 1% as Tech Mahindra, Persistent Systems and Infosys Slide Despite Global AI Rally - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZFRZLUU1WktoRnhxN0Q4dlVET204U0xZY2ppOUNEVUZpdEhVWl90TTlncXdSVFFfMHI0WjFBMmw0d1NnWVk3S3VCOGRqRkdOalpwejBDeEFmS0phR3I2RXhuTzNld2RucHhaWWpKUVhQTTFHOWFpMy1ndVgtQjB5TUN4OTA1b3QwcWtYak9lZjNOUXlBeWVUbE5FaDcxN0pSZzJGU1R0UXdBZnM5cWZyeXpfU1BaSGRkTGF3QmhPN09XTnpiOW1yUnlURkUyVUVLTUpWREZZUUw0Z1BqcDhr?oc=5",
-     "source": "Kotak Neo"
-    },
-    {
-     "title": "Persistent Systems launches AI engineering program with Microsoft Foundry - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazFjeGpvbFlUWUNMeFBaT01NU1BzVU52RGxyTUl0U3owazVOVmhXOW84bWtJOWNfclpabG5Scm9YV01KU0h4TzllRU9DdFpxYlYzMGpaaXBQRWV1NERqZnk4OU0tRmhpcFRiMW5EUW9NNzJMWG5sdEFwY0ctb3FqNVRfVkN1QjZhTFRJMTNvb1lzRHRFUWR2Y0xuOHlONnR4MjBOSUs3aF9WQWhQTHdMUTJTTi1sMkpmWTBGSk9IRTBaVWM?oc=5",
-     "source": "scanx.trade"
-    },
-    {
-     "title": "Persistent Systems (PERSISTENT) Launches Microsoft-Integrated Enterprise AI Program - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSmYwWTM0ZF85eS1TdzRBcGdZU0h0N25nRXhaYmhNbzVfYmFQOXdhSmZfdWFidEE4bjZkMzU1VDc0M3VHSUJxZGlvblRpLW9zS0o0WHVmOWNMSHM4WXNsZUdxX19HdmxoY09aVlowekNEeEdMNnFIMGFtV0twUXlDS2JUa2dFM2ZScGE3NEs2MmJpc1dhS0VQT0FSVXRuSF9zYmFRT1F6OHRUQ2NSTlhfYUpwRGMyOFB1ZzczUnAwNGcwQURsZTlwQmMtWmswVGxZelhnX1hKS2pyUDQ?oc=5",
-     "source": "TradingView"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "PAYTM",
-   "close": 1735.0,
-   "stop": 1695.5,
-   "target": 1941.59,
-   "score": 60,
-   "parts": [
+    23,
     100,
-    16,
-    100,
-    26
+    38
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 47, volume 0.4x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 50, volume 0.6x its 20-day average.",
    "verified": null,
    "headlines": [
     {
@@ -164,9 +59,9 @@
      "source": "BusinessLine"
     },
     {
-     "title": "Resilient to sell 1.98% in One 97 Communications, stake drops to 5.22% - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0tJRlFnRlcwSzljU29tc2xvcTdfTjlOTjFpUlVsV2R5dTB6WU1IQ01mcWtjNXI3d2E3bWdrZjhHREhPdDBfU2h4VUxPcUVuSkZUWE4yblprZjViZ2lnY1A5LUdLRzAzNTY1RVRQLWRQUm1XcWU3WGk1VEJ3am12WEtTaUtCdmZCMkZDb3haRHhtb1ctUDR3UHJRQTFodXI1RUF2Q0x2MUs4WUY2Ukdn?oc=5",
-     "source": "scanx.trade"
+     "title": "One 97 Communications Q2 Results 2026 - Find One 97 Communications Q2 Earnings Result | PAYTM Q2 results - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVhqN2hfYnlpU0NWUWxHbkhSZWtPRXZrbDVGbnRSMFZkNVVrUldJM2JvdWpYTFhVR3B6N0MzTHl5Sk05SUN3ZWw0d1NhZUpFbkFVV1l4OVNjZ1hpdjVhNnp0ZkZVNFpEUGRfRUpKeDVuUnkyQ1E1a3RqdlVQa01oNXRlSmhrYzdRZXA5M0JqQQ?oc=5",
+     "source": "Livemint"
     },
     {
      "title": "Paytm stake sale: Resilient to offload up to 1.98 pc of One 97 Communications in block trade - bfsi.economictimes.indiatimes.com",
@@ -177,10 +72,80 @@
    "flags": []
   },
   {
-   "symbol": "ICICIBANK",
-   "close": 1652.2,
-   "stop": 1584.9,
-   "target": 1774.66,
+   "symbol": "HCLTECH",
+   "close": 1555.0,
+   "stop": 1455.8,
+   "target": 1703.8,
+   "score": 65,
+   "parts": [
+    100,
+    72,
+    25,
+    62
+   ],
+   "pattern": "Breakout with volume",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 69, volume 1.7x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "HCL Technologies signs Rs 14,257 crore AI data center deal in Odisha - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbnduYUxvSFV4aHhvVTR0V3RlTG5oUTAzSjBSd0VLMnlxa1JRTklNWWh4a2lxb2xKU3QyLWRjNnZzWVVhTEdWWE9uS2JyZEdiTG93VXhjdm03UDlobkpxSjA4aGhSREhxdk03ZktQVHFsQWx3Rm5pOUtLcUlpX0VMSmplYmRFQXhnZG9kSDNaQUJOWHFzSkZwSWd0ZWlaTmttdDRBbGZPNTE4eFd1WUVSNjhZRF96emlmcFpVV04xTklPMUstVndQT2dRSmJKcVNtczR6RWRZX2h0NWd0Vm5qbVlvYjdXWDdjNmEta3BOeW01QlhpbThmQjJfSE1rRS1Yb0JOTWM0T3RnS1A0SzNrUnlGQXBRcE41dGpGQ3VxdDRPQQ?oc=5",
+     "source": "scanx.trade"
+    },
+    {
+     "title": "Why IT Stocks are up Today: Nifty IT Surges Nearly 3% in Early Trade as Infosys, Tech Mahindra, TCS, and HCL Tech Lead Gains - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xZkg2X1RvR0tJNi1USDhsckpJZmZxUDQ5V0kwY2stRlN6T0daSXhoaU93UDBjVjFOSXNkNkhhMmtCY1BrbTZVTnhRQ2V6YVNOeF9aVFRFUFAta0VPSVRrOEdUbkhmd1lZb003UGxKQUUzLTZGWnBHbw?oc=5",
+     "source": "Kotak Neo"
+    },
+    {
+     "title": "HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VakFpRExUYldXMkNsOENVSHQ2NUIyNDhRZklKbjVtZGJBMzFsSXpfRGJyVzdQWkxCb0oyYnZIMTRBblBmZl9WRmlRVTZ3Qm8tR1dJS21pQkl6WGpWOWJ0dllEMVpKZEJTaE8w?oc=5",
+     "source": "Upstox"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "MARICO",
+   "close": 943.0,
+   "stop": 915.2,
+   "target": 994.81,
+   "score": 60,
+   "parts": [
+    100,
+    47,
+    43,
+    50
+   ],
+   "pattern": "Near 20-day high",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 64, volume 0.8x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Marico Ltd. Key Financial Ratios \u2013 Valuation, Profitability & More - Value Research",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdGJhNHFGRGVRdWZnWFZobGZNOFFQdEJQYl95N0tlRHZOX2VueUFuS2gzdTlNdUJfZGd0RllBTlR6dlJvSi03b1VHRlk0RmR0NDN1cHEwcXEtYnNhemI2QkFIZDQ0UlhieHpqUjRXdTVuRFdadzIwTy1BNA?oc=5",
+     "source": "Value Research"
+    },
+    {
+     "title": "Marico Limited (MARICO.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sMmk2ZFZFUEFGLVBsWEd0TElxa01rUGtNRUtTd3BYUWV5VndoRFFSZG1HWXRSaEpVTE03Qi1kUVQwNEQ4clJXZ0Q5ZkJhMGwzNGJ0YVN0VW8?oc=5",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "MARICO Outlook for the Week - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hOHFnd25ybmNEODJwaWM3cnB0NzhlMV83amlkU2JMb2ZvS2xNOUU0dVZfRktPeElsR2M0VGRaUnhoRUxVT0pBdWFfclp6VWpFQ0k1ZURlb2J2cGtTeFlXSXJ0S1cwaGNF?oc=5",
+     "source": "Equitypandit"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "PERSISTENT",
+   "close": 6425.0,
+   "stop": 6100.5,
+   "target": 7016.54,
    "score": 60,
    "parts": [
     100,
@@ -190,77 +155,42 @@
    ],
    "pattern": "Near 20-day high",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 63, volume 0.4x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 63, volume 0.8x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Singapore",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNk1PczRZNVVwTC1Db0R2ckYtMllKMVNKMGhRNEI4Uk9EVlB1Z2hfeHVmVmQzamlSWFNTcVJEMV9Cb1A2dnFwSHh1ZnJMYUND?oc=5",
-     "source": "Yahoo Finance Singapore"
-    },
-    {
-     "title": "ICICIBANK Share Price Today - ICICI Bank on NSE/BSE - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtenFscnpQOFlPM21KMjdXWFAwdlhfdjNib3Vkamx3X3VqdXhNN1NIckRUZEt2RVdwSGlVQld4RVZDcFNEMGhlM2ZxNjZqUERvVG1sTQ?oc=5",
-     "source": "scanx.trade"
-    },
-    {
-     "title": "ICICI 3 in 1 Account: Manage Banking, Investment and Trading Together - ICICI Direct",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ub201ZXRjYmJ5RHNVenNyQ3ZPbjVsMDBfZmtuMEFLYUJBaDYybEpUZG5Jd1dCVEdsYU4zZU1mVkhIVE1nRlloQVl1dE1xbDk3S0hZaA?oc=5",
-     "source": "ICICI Direct"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "CIPLA",
-   "close": 1488.0,
-   "stop": 1423.83,
-   "target": 1584.26,
-   "score": 58,
-   "parts": [
-    100,
-    56,
-    25,
-    50
-   ],
-   "pattern": "Breakout with volume",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 69, volume 1.3x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Weekly Recap: U.S. launches may lift revenue 40% and Manchanda favors Cipla - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQWRrMmtVdW13cE5SMFVJQ1lJUlpRZGJPNTBmeS1Ka1d5a08wTUN1TTdwWFR2cXZwM2s4LWV4YzNwOUtLTmx3dkM0Z01jdUtZQWJZekctRHRkTEl2Sk1teFhGUTVZWndCSUNTQUIzay02NU8zVW52X3ZOMkd6X2JJZmFlc2xwUWJNMFNXdk0ydGhPcFdYTjczd011VnNMdkNJcFJyQjE3SG56VHhyaDY1WUN0eTlYa3JSVUt3ZGtjQmo5WThqUG5oaTFEZVJHM0E?oc=5",
+     "title": "The Best HR Teams Will Work Like Product Teams: Persistent Systems Rajiv Naithani - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMDJiQ1JnX1Vza2NfbTlsak5JaXk1STlOWVNBQWFwR3NuTWtIRlFDaXMzODZ5RFdfbF9YaXhCbl9ZVG1GdFRmYnJ2SG9rVFVDT2p0OFV3X2VmdG5nUnFPZHZhbFR3TC1ES2ttYkFsS0YxSUF1RGxkekJrN0w3cllTVkJqTnhtRkItU3JLRUFoV1ptNEhBYkxqcG1TcV9jYnBoalk1aHVZZTVTMW1uZ2hUY1hzQUlRWFgtN0lNQ2xTV29tSWhzS3lfMURPS0lkN0dNYTIw?oc=5",
      "source": "TradingView"
     },
     {
-     "title": "Sun Pharma, Cipla remain top pharma picks; CDMO valuations look expensive, says Systematix - CNBC TV18",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEJfVkpROFgybWtsbVRXOFlIa2h4NTQ3Z052UV9QRVlYTGE1ZXBxcFhhY3dkZUtHV05BS0Y0VldaV1FhOGdEdndEZTBMdWdWLVAweUsya3NmZVVWcFJnYWQ2RHhubEQ5Xy14Zm84Uk16eEwyR1F6YWVUVlBJNUpyNFpOckt3THFoeEtCQ0hrU21zTmFXSmE2bkg1VzJRbkktNkl4U0Jpei1XSThfVURWX2FKQVRhRzJtZmtTZTM2aC1oemZuS2VCQThxNjfSAdIBQVVfeXFMT2VDZFZUODdiZHpObFh3X0ZfUDRRNUFhRkdlV1hXTmNCbHl3VUxvQkxXejhHangyczFpZ1BaMzM4MEdXa2ppc05QZmlXMHhRa0VGR0l4bUFwTWdlUVdHUEk5ZlFsYXBkUUZ0RENOelJIRWFrSUI0aXM1Nzl2cWdOUmoySVpjZGRjSm5NT2plMXBjcjhPQ3VreGhKcmJoSlNUNzJfZUxnaFhWWV9NMW1palFTMW1ReVJyaEJSSGZwaTcyeVBjWHVFa19KM282WUhJVjBR?oc=5",
-     "source": "CNBC TV18"
+     "title": "Persistent Systems to host investor meet on December 8, 2026 - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1d6cUdXTGV2X243czBWakxCaHVhSlpEMjRNMENyTWdEc1NuR0JtZEdpUFM1cWZ1cTRrbFZCYVdwNHdXN2cyOXc3Tkc5blZ0ZVVMZjRLcm4yWk9ILVgwZTlYcVdOOWszWFU3R0Q3R3ZOZHE0QnBuaDZaX2MyQi1XeW11YnNxbFN4NWZKbFY3QmJUeGU3NFhTUlFSa3N2MVNyQU5BbGNGZTlmZHdQdlQw?oc=5",
+     "source": "scanx.trade"
     },
     {
-     "title": "Cipla Corporate Actions: Latest Updates & Details - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rVkNIXzFlQ0ZRUVh0VWRFckZvZG15ejBTQV9KSEduM2FBYTFTOHVwZDFCUUFNSWNVUnRJXzd0QWMtUTlfMnVsWkVmM1ZUbXltQnNINmNqZHhuNTJSV2lTQ0EyT3dzNUJZTEhYdldRTkIxREt3UjlN?oc=5",
-     "source": "Kotak Neo"
+     "title": "Coding is no longer the whole job: Persistent\u2019s chief people officer on the new rules of tech talent - People Matters - HR News",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbExGQ3pKMlNId1hKVjE5aGEwZVJKRll1LVFBbmNIYUJJNWdVbHE2UXR5XzdwOVRKVFhZNG5COEUwS2dkQkhvNXdpNzBpT1BDVS1EazJNRUQwMWUyMGpJZXpRbEV5SGV5Z18zQjdyZ2oxaGdMOElUQjU0WTdiR0pLNnY1VnhiRTNxUkdaVkxlU2R0TjBPaE0wYW5VR2VaeklfN1RVT3lUQ09famFFZVZQcEItOVZHNkF5Snl1WFlRZmRZWnExYS14WG1KbDB1cmg0NDVSaEk3cGkxWDZlaFpkbktFTnpPdDRtYjEtUnFucnJycTIz?oc=5",
+     "source": "People Matters - HR News"
     }
    ],
    "flags": []
   },
   {
    "symbol": "ETERNAL",
-   "close": 379.0,
-   "stop": 360.35,
-   "target": 409.54,
+   "close": 379.4,
+   "stop": 360.8,
+   "target": 409.69,
    "score": 58,
    "parts": [
     100,
-    50,
-    32,
+    49,
+    31,
     50
    ],
    "pattern": "Near 20-day high",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 62, volume 0.6x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 62, volume 0.7x its 20-day average.",
    "verified": true,
    "headlines": [
     {
@@ -282,10 +212,80 @@
    "flags": []
   },
   {
-   "symbol": "MARICO",
-   "close": 941.75,
-   "stop": 907.15,
-   "target": 993.65,
+   "symbol": "ICICIBANK",
+   "close": 1666.5,
+   "stop": 1585.67,
+   "target": 1787.74,
+   "score": 57,
+   "parts": [
+    100,
+    54,
+    25,
+    50
+   ],
+   "pattern": "Near 20-day high",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 64, volume 1.0x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNk1PczRZNVVwTC1Db0R2ckYtMllKMVNKMGhRNEI4Uk9EVlB1Z2hfeHVmVmQzamlSWFNTcVJEMV9Cb1A2dnFwSHh1ZnJMYUND?oc=5",
+     "source": "Yahoo Finance Singapore"
+    },
+    {
+     "title": "ICICIBANK Share Price Today - ICICI Bank on NSE/BSE - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtenFscnpQOFlPM21KMjdXWFAwdlhfdjNib3Vkamx3X3VqdXhNN1NIckRUZEt2RVdwSGlVQld4RVZDcFNEMGhlM2ZxNjZqUERvVG1sTQ?oc=5",
+     "source": "scanx.trade"
+    },
+    {
+     "title": "ICICI Bank Ltd. Share Price Today - ICICI Bank Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSQ0o1T2hvcWxvTWM2N2ZwYkU0WEFwR3hBMlRDYW9yajA3ODN5cDRzNkpWdU9BMjQtdmx2NDA1di1NT3BzN3FqSmFOQmN6MWU5SDBkLUdCQ1ZZSzFtTkhNR0NGMERuOTZ6cm82b01oRDItc0NCUFNicjdyVlQ?oc=5",
+     "source": "CNBC TV18"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "NAUKRI",
+   "close": 1217.4,
+   "stop": 1168.0,
+   "target": 1315.52,
+   "score": 57,
+   "parts": [
+    100,
+    30,
+    49,
+    50
+   ],
+   "pattern": "Near 20-day high",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 53, volume 0.6x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "eClerx Services Share Price - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbXA1bXpXSjNxcWpGd1J5TlMyS3JScjREdlRIT3ducUM1S1F0NHJDcG1ySGhIb0VVVTBnOE4xZS03TkkzTWw3bDZjVWp3ei1hNmR6ZGZ2UEozTThWd3lCNGQ0dUVGbDBadGc?oc=5",
+     "source": "Upstox"
+    },
+    {
+     "title": "Top 5 stocks to buy today: Stock market recommendations for December 8, 2026; check list - The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeUQyVFh4TWxxVUUxdHlDQXBKV2JVbTduQWRzYVc4cEcwNFVVU0FvQjN0R011Qk9VblpSU3BMeGdRNmpDSWpBSnJJZkJJSnNGeDdEY296ZWVyYURTUmJOSVYyX2twYU05aWFiSko0TGVBT3liRHp0ZXhuSWVCUWhTcHZoVWxVSXRBOXVyQWI3LUdlT29pTFVqdE4zY1V6amlvS0c4M3Q1VzAwS2dCZEx4Ni1HYmptZmJqTnVxNkFra1NRaHMwUWNnLW1HZFlPWElCSjJZbHNXMWgwb1Z0cDVJdGJIYVkxcUdIdHRYM3lBMF83b1hVRlRweGptcy1qaHZGQzd2dDFDTFdXWnNsTUVkX3ZrWV9kUHhlSzBPdDNGT1Bna1BnUmpOMk44bzFfUW15cmpObTFhRdIBvAJBVV95cUxNZURCMG5ua2tDSXFjeC1DbTVPVzFNbzY0WlZkUlJnUFV6ZmJldjUwbHdyQk9hSktIdDRNOVFTb0l3cVpWbXpUODZmaTV4MWkxN2xScDdaaHdQOXA3dkxncUlCb0VGVUdTZ0lyU0pzRUVZV2NjMDhvYzdoYXpXTlVwaGp0ZnYtX3RlY0JFVnBQUG52RVhDQk5Ka0xSU2VmbjR4ZDdnUGs0NUNjVlFVa0Q3T2RkRlRHSDN4V01adllDbEJvVElIVlEwcVhTUm83QkZ1MTBJVjZGNjhjcFVZTmZRcWtzQmlxZWhrNEVoYU9fVm1Sc3p6MmEzOGstalhPeGptTWtPS3l0Rzdub3pSUC00UVB4Z2dNWVZQejZzQWk2RUhOOFE5Zm1BVzZDejZ1U25LS1cyZW9ZLVUyZ1RY?oc=5",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Info Edge (India) Limited Stock Price Today | NAUKRI/INR Live Chart & News - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fcG40T1VYM1h5YmVuRkx2Qi1Gckt0TG9BaC1EbWFJLV93Tk80azhhQXFiOHIwemk1dDFUN0hJWno2WVpyT2M5M3FDSl81ZjZrNGFiMWpxOVZObVhLd0ltV3dtRQ?oc=5",
+     "source": "Traders Union"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "close": 1353.3,
+   "stop": 1295.37,
+   "target": 1440.19,
    "score": 56,
    "parts": [
     100,
@@ -295,53 +295,18 @@
    ],
    "pattern": "Near 20-day high",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 63, volume 0.7x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 61, volume 0.7x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "Marico Ltd. Key Financial Ratios \u2013 Valuation, Profitability & More - Value Research",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdGJhNHFGRGVRdWZnWFZobGZNOFFQdEJQYl95N0tlRHZOX2VueUFuS2gzdTlNdUJfZGd0RllBTlR6dlJvSi03b1VHRlk0RmR0NDN1cHEwcXEtYnNhemI2QkFIZDQ0UlhieHpqUjRXdTVuRFdadzIwTy1BNA?oc=5",
-     "source": "Value Research"
-    },
-    {
-     "title": "Marico Limited (MARICO.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sMmk2ZFZFUEFGLVBsWEd0TElxa01rUGtNRUtTd3BYUWV5VndoRFFSZG1HWXRSaEpVTE03Qi1kUVQwNEQ4clJXZ0Q5ZkJhMGwzNGJ0YVN0VW8?oc=5",
-     "source": "Yahoo! Finance Canada"
-    },
-    {
-     "title": "Marico raises stake in Cosmix Wellness to 80% with Rs 113.65 crore investment - Adgully",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmNOcUJLVUJ3MHU4Sk9GTkl2YzJVYWcxRWFOdVp0OXhlVUZVWkFmc29tSzFVWUV3S2diTTBBSkQwRkZuWlE0TG5hdm9YR1V3TVEzT1VWd2haVTBnZWI5aUprVE82M2J5V29xWmZZSHpKN1hka0FYQjNPWk1HWTFobXBsNWZUSTA0OTZfSFZ2TURaN25JTXJNTXVrVk9lMnhMT0YzUl9iMnZmTUd0RThF?oc=5",
-     "source": "Adgully"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "close": 1346.9,
-   "stop": 1287.24,
-   "target": 1436.39,
-   "score": 55,
-   "parts": [
-    100,
-    44,
-    25,
-    50
-   ],
-   "pattern": "Near 20-day high",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 59, volume 0.6x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "JSW Steel Ltd Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwb19YYVl2TnE3d3JTc3YtUXhTUlRVajZCaWVjWGZFaUVlWHVnTmp4bmZ2MDVMbjZ0alh4RnRGVVFMalRkNEJKM2hfNlBoUWd3Sk1mSC1laHdQSXAxSy1fWEpjdjB4ZEJqTFE?oc=5",
+     "title": "JSW Steel\u2019s November output rises 16% to 24.40 lakh tonnes - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWFGZmZlTjNZdEFzekhFRVZJam8zTEFQcFVPNWM3T3EwYUpJRndLT2s2QU9XbFk4MUY1N2VsWDZZQWoxTUp6WmtUUHE5M2kxY0pWS2pIUTBBa3NWRG5nS08wQnBhR3BPZ0tScDdiR3ZUWTdXbUQwbjFQZFhnTHFFRXZsRGc4RkZycGQ3amhNWnBLTnNGWm4xcVM3SWViNTBPRzhVYVRJaGdPYlpFNkZjbXNWUy1LSmNMd2JYaGFIcDFMZkVDWm9ZRlo2aU5EYXPSAdYBQVVfeXFMT0ZLRU1oNjY5cHMydldfTUxvZFF4ZUdpbVhQX1ljT3I4M2FwSF9lcFh1enJRbUZhYVJNbVV4eUV4THpQeGJsRjA3YnB0Sld0MlVyeWFxUjkwcU1HelBPTHBWNm42eFVPYXRLNkt3b3FjbkU2TGl0R01FRzhOZ3VGUXJlLVV2QVZLeWhlNV9lMkN1Wi1XWjMwMEhabFJwWmk4Um1naUJXa2RmVC00cDNSa2RfUFBOc1FYclNLNUhFVzdRUVJ3SXpURGdNdjkwNV94WUJkQ2xtZw?oc=5",
      "source": "BusinessLine"
     },
     {
-     "title": "Nirmalendu Mishra rejoins JSW Steel as CMO of JSW JFE Steel - Storyboard18",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFh2WGhYNVItVUhIZEpKTXBibkU2TTZBSlkzbzdHNzhBV2oxTzlLN3ZpZ0F3eDg4WEJUZ3lOTEV2YkF1QXhtMjJPTGNBM0ptM015UllnR2Q2dWs2WmdjVjAtSHgtMjQzaFNFc2tiemRpNEVFaVUwRDlFTzIzdzY0R1BwX19na2pheEsyeEJMeFkzRW9YNzNRdDJTWUF1ZDhYaXZjTU5ZeFh2Q2RtdWVyMTNn0gG3AUFVX3lxTE0wVDdSbnpHVDFsOUZlZVZZYUZTaEM3bHFHbmhvSVlPN2MzSGNrdkpRcnpDcTdUREN4LVJ0eUxTLXhlSko0OGhIejlITTBuZWdxTER1U3B0VjlWaWd1YmR1S2Z1YUlVR01TV2NaaWYxZi1sRXdCNVdyYTVXVk12dEloYnp3X0tDRV95U18ybHR6NWpILTZLQUhqTHFyTlNPejVGU3ZvWnRWckp2S3h5SVN0dHM2Q2paVQ?oc=5",
-     "source": "Storyboard18"
+     "title": "JSW Steel Reports 16% Rise in November Crude Steel Production; Shares Rise 0.24% - HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZVEpLWVk0RjlGaFN6Z2t4SkE5ZWxzRExrSi1nQU0yMFQzcW9ubUEwaG1scmdRM0Y4Rmx6THFxdTdiWUxraE5rdVNrMjV5eEk0RHcwUHNIUVMtNGtQUG55S0xoSUhnN3RQaHhNam8wcVo2ekx2Q2JmdGZHaw?oc=5",
+     "source": "HDFC Sky"
     },
     {
      "title": "Nirmalendu Mishra joins JSW Steel as Chief Marketing Officer - Exchange4Media",
@@ -350,36 +315,73 @@
     }
    ],
    "flags": []
+  },
+  {
+   "symbol": "INDIGO",
+   "close": 5675.0,
+   "stop": 5429.0,
+   "target": 6090.48,
+   "score": 52,
+   "parts": [
+    100,
+    52,
+    34,
+    23
+   ],
+   "pattern": "Near 20-day high",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 62, volume 0.9x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "InterGlobe Aviation Limited (INDIGO.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NTk96bG5EUWlvcXBNTm5fNU1vWDh5UUxONmhHbGFHVy1FT1BRUVNlMXdYR2Q1NnVlR0ZUdG5yODVLU1JFbVFkdFMxaE1KeFFQdnIyemVUc2k?oc=5",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "Broker\u2019s Call: InterGlobe Aviation (Sell) - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXRGdnRseEJuTUpJOEJmTWNCaVlzRUt0WE05aGhnQ0FwaHBfVGdkdWxRNDljZENxWVlmV0d5QV83WUs3Q0hfTmZycUtmLVFmYzNyb0g1V2NPb000d1U0dGNCOE9hYU9BWFNyaEZOLTk2Z3VIYjAyTVBlY2oyOUZUSk8xZ3A0S1JWMXFfakhyQ0lIbFpWbEU1Q3J6NFA4WFpYSndtLdIBqwFBVV95cUxPVmlDeEx5b1BJRUFVMm5pejNLYTAwT1FKY09URmRoRlVPbXZnQXFaQUJLQzJkNER6RGdzbVRjODE4STZyTy05dEpvdlRFRXRVUVlvdW11NnVUczAyNXVvTDBwemZiNG1UeDRCNG9LTWxfckFCdGNScU5kd0NkLXdSbDNfNmlCemJyVjlMNndPM1UtdTQ3a19HYk5OdWtLZFVQQVVMOGpad29selU?oc=5",
+     "source": "BusinessLine"
+    },
+    {
+     "title": "Broker\u2019s Call: InterGlobe Aviation (Sell) - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjA0RUx6czFDdl9VY01FQUgzUmhWcmJpZmxkaFB4RWVFbVA4d1ZncUpmYVpOMl96alFfY0hyVEJFVEJ4elBUV2tTZkRWRnVVQl9wd3hSRHUtcVhRYXB1cEZPaGVmN0pwMVpFOEZYb05qWjAwSXRVN3llckNNLVJTeHB2cVp3ekxIWUtFdjdHdVdqUVJWQUhIZlMwYw?oc=5",
+     "source": "TradingView"
+    }
+   ],
+   "flags": [
+    "DGCA imposes \u20b93.75 lakh penalty on IndiGo staff over maintenance audit lapses - Indian Aviation News Net"
+   ]
   }
  ],
  "etf": [
   {
    "symbol": "JUNIORBEES",
-   "close": 795.52,
+   "close": 797.05,
    "stop": 782.7,
-   "target": 829.62,
-   "score": 70,
+   "target": 831.37,
+   "score": 68,
    "parts": [
     100,
-    49,
-    83,
+    54,
+    70,
     50
    ],
    "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 62.",
+   "why": "Uptrend, above both averages, RSI 63.",
    "verified": true
   },
   {
-   "symbol": "ITBEES",
-   "close": 38.31,
-   "stop": 35.72,
-   "target": 42.19,
-   "score": 66,
+   "symbol": "NIFTYBEES",
+   "close": 296.29,
+   "stop": 290.63,
+   "target": 310.18,
+   "score": 67,
    "parts": [
     100,
-    89,
-    25,
+    44,
+    73,
     50
    ],
    "pattern": "Uptrend, above both averages",
@@ -388,46 +390,46 @@
    "verified": true
   },
   {
-   "symbol": "NIFTYBEES",
-   "close": 295.1,
-   "stop": 289.01,
-   "target": 308.6,
+   "symbol": "ITBEES",
+   "close": 38.63,
+   "stop": 35.95,
+   "target": 42.64,
    "score": 63,
    "parts": [
     100,
-    41,
-    61,
+    76,
+    25,
     50
    ],
    "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 66.",
+   "why": "Uptrend, above both averages, RSI 68.",
    "verified": true
   }
  ],
  "long": [
   {
    "symbol": "ETERNAL",
-   "close": 379.0,
-   "stop": 310.78,
-   "target": 492.7,
+   "close": 379.4,
+   "stop": 311.11,
+   "target": 493.22,
    "score": 74,
    "parts": [
     100,
-    93,
+    95,
     53,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 49% in 6 months, above its 200-day average, worst fall 13%, volatility 29%. Fundamentals not checked.",
+   "why": "Up 48% in 6 months, above its 200-day average, worst fall 12%, volatility 29%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "COFORGE",
-   "close": 2252.0,
-   "stop": 1846.64,
-   "target": 2927.6,
+   "close": 2268.5,
+   "stop": 1860.17,
+   "target": 2949.05,
    "score": 73,
    "parts": [
     100,
@@ -437,143 +439,143 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 57% in 6 months, above its 200-day average, worst fall 15%, volatility 37%. Fundamentals not checked.",
+   "why": "Up 58% in 6 months, above its 200-day average, worst fall 15%, volatility 37%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "PAYTM",
-   "close": 1735.0,
-   "stop": 1422.7,
-   "target": 2255.5,
+   "close": 1762.0,
+   "stop": 1444.84,
+   "target": 2290.6,
    "score": 70,
    "parts": [
     100,
-    94,
-    35,
+    96,
+    36,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 63% in 6 months, above its 200-day average, worst fall 15%, volatility 43%. Fundamentals not checked.",
+   "why": "Up 66% in 6 months, above its 200-day average, worst fall 15%, volatility 43%. Fundamentals not checked.",
    "verified": null
   },
   {
    "symbol": "KOTAKBANK",
-   "close": 522.4,
-   "stop": 428.37,
-   "target": 642.2,
-   "score": 67,
+   "close": 518.8,
+   "stop": 425.42,
+   "target": 633.97,
+   "score": 68,
    "parts": [
     100,
     65,
-    53,
-    50
-   ],
-   "pattern": "Steady uptrend, shallow pullbacks",
-   "timeframe": "1-3 years",
-   "why": "Up 37% in 6 months, above its 200-day average, worst fall 17%, volatility 23%. Fundamentals not checked.",
-   "verified": true
-  },
-  {
-   "symbol": "ICICIBANK",
-   "close": 1652.2,
-   "stop": 1354.8,
-   "target": 1949.14,
-   "score": 66,
-   "parts": [
-    100,
-    55,
-    57,
-    50
-   ],
-   "pattern": "Steady uptrend, shallow pullbacks",
-   "timeframe": "1-3 years",
-   "why": "Up 32% in 6 months, above its 200-day average, worst fall 14%, volatility 23%. Fundamentals not checked.",
-   "verified": true
-  },
-  {
-   "symbol": "MARICO",
-   "close": 941.75,
-   "stop": 791.81,
-   "target": 1209.29,
-   "score": 62,
-   "parts": [
-    100,
-    41,
     56,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 14% in 6 months, above its 200-day average, worst fall 13%, volatility 25%. Fundamentals not checked.",
+   "why": "Up 37% in 6 months, above its 200-day average, worst fall 15%, volatility 23%. Fundamentals not checked.",
+   "verified": true
+  },
+  {
+   "symbol": "ICICIBANK",
+   "close": 1666.5,
+   "stop": 1366.53,
+   "target": 1976.81,
+   "score": 66,
+   "parts": [
+    100,
+    56,
+    59,
+    50
+   ],
+   "pattern": "Steady uptrend, shallow pullbacks",
+   "timeframe": "1-3 years",
+   "why": "Up 32% in 6 months, above its 200-day average, worst fall 13%, volatility 23%. Fundamentals not checked.",
+   "verified": true
+  },
+  {
+   "symbol": "MARICO",
+   "close": 943.0,
+   "stop": 792.76,
+   "target": 1188.36,
+   "score": 62,
+   "parts": [
+    100,
+    40,
+    56,
+    50
+   ],
+   "pattern": "Steady uptrend, shallow pullbacks",
+   "timeframe": "1-3 years",
+   "why": "Up 15% in 6 months, above its 200-day average, worst fall 13%, volatility 25%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "PERSISTENT",
-   "close": 6401.0,
-   "stop": 5248.82,
-   "target": 8321.3,
+   "close": 6425.0,
+   "stop": 5268.5,
+   "target": 8352.5,
    "score": 62,
    "parts": [
     100,
-    61,
+    63,
     35,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 25% in 6 months, above its 200-day average, worst fall 22%, volatility 34%. Fundamentals not checked.",
+   "why": "Up 28% in 6 months, above its 200-day average, worst fall 22%, volatility 34%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "FEDERALBNK",
-   "close": 358.5,
-   "stop": 310.45,
-   "target": 434.71,
+   "close": 359.0,
+   "stop": 310.78,
+   "target": 430.9,
    "score": 61,
    "parts": [
     100,
-    42,
+    41,
     52,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 19% in 6 months, above its 200-day average, worst fall 15%, volatility 26%. Fundamentals not checked.",
+   "why": "Up 20% in 6 months, above its 200-day average, worst fall 15%, volatility 26%. Fundamentals not checked.",
    "verified": true
   },
   {
-   "symbol": "APOLLOHOSP",
-   "close": 9348.0,
-   "stop": 8060.68,
-   "target": 11227.69,
-   "score": 59,
+   "symbol": "INDIGO",
+   "close": 5675.0,
+   "stop": 4734.49,
+   "target": 6527.95,
+   "score": 60,
    "parts": [
     100,
-    33,
-    53,
+    46,
+    43,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 13% in 6 months, above its 200-day average, worst fall 16%, volatility 24%. Fundamentals not checked.",
+   "why": "Up 27% in 6 months, above its 200-day average, worst fall 18%, volatility 31%. Fundamentals not checked.",
    "verified": true
   },
   {
-   "symbol": "CIPLA",
-   "close": 1488.0,
-   "stop": 1328.03,
-   "target": 1662.89,
-   "score": 58,
+   "symbol": "TORNTPHARM",
+   "close": 4925.0,
+   "stop": 4459.6,
+   "target": 5760.34,
+   "score": 60,
    "parts": [
     100,
-    18,
-    66,
+    32,
+    60,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 6% in 6 months, above its 200-day average, worst fall 12%, volatility 17%. Fundamentals not checked.",
+   "why": "Up 14% in 6 months, above its 200-day average, worst fall 12%, volatility 23%. Fundamentals not checked.",
    "verified": true
   }
  ],

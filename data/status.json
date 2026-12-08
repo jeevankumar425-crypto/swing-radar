@@ -1,7 +1,7 @@
 {
  "ok": true,
- "time": "2026-12-08T10:04+05:30",
- "asof": "2026-12-07",
+ "time": "2026-12-09T05:22+05:30",
+ "asof": "2026-12-08",
  "notes": [
   "Checked against BSE: 21 match, 2 not tagged, 0 removed.",
   "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart",
