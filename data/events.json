@@ -1,5 +1,53 @@
 [
  {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "New pick",
+  "m": "BHARTIARTL entered your swing picks (score 70, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "New pick",
+  "m": "HEROMOTOCO entered your swing picks (score 68, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "New pick",
+  "m": "FEDERALBNK entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "New pick",
+  "m": "HDFCBANK entered your swing picks (score 59, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "Warning",
+  "m": "HDFCBANK: HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo"
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "Data check",
+  "m": "Checked against BSE: 21 match, 2 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "Data check",
+  "m": "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart"
+ },
+ {
+  "t": "2026-12-10T09:22+05:30",
+  "d": "2026-12-09",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-09T05:22+05:30",
   "d": "2026-12-08",
   "k": "New pick",
@@ -190,53 +238,5 @@
   "d": "2026-12-03",
   "k": "New pick",
   "m": "APOLLOHOSP entered your swing picks (score 52, Near 20-day high)."
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "Data check",
-  "m": "Checked against BSE: 16 match, 7 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "Data check",
-  "m": "Kept without tag: FEDERALBNK on 30 Nov: NSE 377.60 vs BSE 372.35, 1.4% apart"
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "Data check",
-  "m": "Kept without tag: HEROMOTOCO on 30 Nov: NSE 5732.00 vs BSE 5651.10, 1.4% apart"
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "Data check",
-  "m": "Kept without tag: ETERNAL on 30 Nov: NSE 381.80 vs BSE 377.10, 1.2% apart"
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "Data check",
-  "m": "Kept without tag: ICICIBANK on 30 Nov: NSE 1685.10 vs BSE 1665.10, 1.2% apart"
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "Data check",
-  "m": "Kept without tag: TORNTPHARM on 30 Nov: NSE 5176.60 vs BSE 5099.00, 1.5% apart"
- },
- {
-  "t": "2026-12-03T20:59+05:30",
-  "d": "2026-12-03",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-02T17:00+05:30",
-  "d": "2026-12-02",
-  "k": "New pick",
-  "m": "MARICO entered your swing picks (score 74, Near 20-day high)."
  }
 ]
