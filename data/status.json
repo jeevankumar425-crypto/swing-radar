@@ -1,12 +1,10 @@
 {
  "ok": true,
- "time": "2026-12-12T11:47+05:30",
- "asof": "2026-12-10",
+ "time": "2026-12-12T13:18+05:30",
+ "asof": "2026-12-11",
  "notes": [
-  "Checked against BSE: 23 match, 1 not tagged, 1 removed.",
-  "Removed: MOTHERSON on 10 Dec: NSE 165.00 vs BSE 169.00, 2.4% apart",
-  "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart",
-  "News: headlines found for 9 of 9 picks (simple keyword check, not a full reading)."
+  "Checked against BSE: 25 match, 0 not tagged, 0 removed.",
+  "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
  ],
  "error": null
 }
