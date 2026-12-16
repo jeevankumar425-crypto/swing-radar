@@ -1,5 +1,53 @@
 [
  {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "New pick",
+  "m": "SOLARINDS entered your swing picks (score 74, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "New pick",
+  "m": "TVSMOTOR entered your swing picks (score 74, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "New pick",
+  "m": "SBIN entered your swing picks (score 73, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "New pick",
+  "m": "UNIONBANK entered your swing picks (score 72, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "New pick",
+  "m": "ULTRACEMCO entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "New pick",
+  "m": "WIPRO entered your swing picks (score 62, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "Data check",
+  "m": "Checked against BSE: 25 match, 0 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-17T02:59+05:30",
+  "d": "2026-12-16",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-16T11:46+05:30",
   "d": "2026-12-15",
   "k": "New pick",
@@ -190,53 +238,5 @@
   "d": "2026-12-10",
   "k": "News",
   "m": "News: headlines found for 9 of 9 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "New pick",
-  "m": "BHARTIARTL entered your swing picks (score 70, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "New pick",
-  "m": "HEROMOTOCO entered your swing picks (score 68, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "New pick",
-  "m": "FEDERALBNK entered your swing picks (score 66, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "New pick",
-  "m": "HDFCBANK entered your swing picks (score 59, Near 20-day high)."
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "Warning",
-  "m": "HDFCBANK: HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo"
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "Data check",
-  "m": "Checked against BSE: 21 match, 2 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "Data check",
-  "m": "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart"
- },
- {
-  "t": "2026-12-10T09:22+05:30",
-  "d": "2026-12-09",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
  }
 ]
