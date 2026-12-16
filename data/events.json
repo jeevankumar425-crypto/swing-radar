@@ -1,5 +1,53 @@
 [
  {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "New pick",
+  "m": "LT entered your swing picks (score 72, Breakout with volume)."
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "New pick",
+  "m": "DIXON entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "New pick",
+  "m": "INFY entered your swing picks (score 60, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "New pick",
+  "m": "MARICO entered your swing picks (score 60, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "New pick",
+  "m": "IDFCFIRSTB entered your swing picks (score 56, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "Warning",
+  "m": "IDFCFIRSTB: Fake Cheques, Forged Records: Inside Rs 657 Crore IDFC Bank Fraud In Haryana - NDTV"
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "Data check",
+  "m": "Checked against BSE: 25 match, 0 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-16T11:46+05:30",
+  "d": "2026-12-15",
+  "k": "News",
+  "m": "News: headlines found for 8 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-15T15:59+05:30",
   "d": "2026-12-14",
   "k": "New pick",
@@ -190,53 +238,5 @@
   "d": "2026-12-09",
   "k": "News",
   "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "New pick",
-  "m": "MOTHERSON entered your swing picks (score 69, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "New pick",
-  "m": "NAUKRI entered your swing picks (score 57, Near 20-day high)."
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "New pick",
-  "m": "INDIGO entered your swing picks (score 52, Near 20-day high)."
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "Warning",
-  "m": "INDIGO: DGCA imposes \u20b93.75 lakh penalty on IndiGo staff over maintenance audit lapses - Indian Aviation News Net"
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "Data check",
-  "m": "Checked against BSE: 21 match, 2 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "Data check",
-  "m": "Kept without tag: PAYTM on 04 Dec: NSE 1745.00 vs BSE 1712.00, 1.9% apart"
- },
- {
-  "t": "2026-12-09T05:22+05:30",
-  "d": "2026-12-08",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-08T08:14+05:30",
-  "d": "2026-12-07",
-  "k": "New pick",
-  "m": "HCLTECH entered your swing picks (score 66, Breakout with volume)."
  }
 ]
