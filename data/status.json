@@ -1,9 +1,9 @@
 {
  "ok": true,
- "time": "2026-12-18T01:24+05:30",
- "asof": "2026-12-17",
+ "time": "2026-12-18T23:27+05:30",
+ "asof": "2026-12-18",
  "notes": [
-  "Checked against BSE: 25 match, 0 not tagged, 0 removed.",
+  "Checked against BSE: 24 match, 1 not tagged, 0 removed.",
   "News: headlines found for 9 of 10 picks (simple keyword check, not a full reading)."
  ],
  "error": null
