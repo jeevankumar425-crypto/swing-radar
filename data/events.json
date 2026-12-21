@@ -1,5 +1,41 @@
 [
  {
+  "t": "2026-12-22T02:54+05:30",
+  "d": "2026-12-21",
+  "k": "New pick",
+  "m": "CHOLAFIN entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-22T02:54+05:30",
+  "d": "2026-12-21",
+  "k": "New pick",
+  "m": "SBIN entered your swing picks (score 64, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-22T02:54+05:30",
+  "d": "2026-12-21",
+  "k": "New pick",
+  "m": "JSWSTEEL entered your swing picks (score 63, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-22T02:54+05:30",
+  "d": "2026-12-21",
+  "k": "New pick",
+  "m": "EICHERMOT entered your swing picks (score 59, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-22T02:54+05:30",
+  "d": "2026-12-21",
+  "k": "Data check",
+  "m": "Checked against BSE: 25 match, 0 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-22T02:54+05:30",
+  "d": "2026-12-21",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-18T23:27+05:30",
   "d": "2026-12-18",
   "k": "New pick",
@@ -202,41 +238,5 @@
   "d": "2026-12-14",
   "k": "New pick",
   "m": "TVSMOTOR entered your swing picks (score 72, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-15T15:59+05:30",
-  "d": "2026-12-14",
-  "k": "New pick",
-  "m": "SOLARINDS entered your swing picks (score 70, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-15T15:59+05:30",
-  "d": "2026-12-14",
-  "k": "New pick",
-  "m": "HEROMOTOCO entered your swing picks (score 67, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-15T15:59+05:30",
-  "d": "2026-12-14",
-  "k": "New pick",
-  "m": "BSE entered your swing picks (score 65, Near 20-day high)."
- },
- {
-  "t": "2026-12-15T15:59+05:30",
-  "d": "2026-12-14",
-  "k": "Data check",
-  "m": "Checked against BSE: 24 match, 1 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-15T15:59+05:30",
-  "d": "2026-12-14",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-12T13:18+05:30",
-  "d": "2026-12-11",
-  "k": "New pick",
-  "m": "LT entered your swing picks (score 63, Near 20-day high)."
  }
 ]
