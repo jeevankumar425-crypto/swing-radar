@@ -1,5 +1,47 @@
 [
  {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "New pick",
+  "m": "INDIGO entered your swing picks (score 76, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "New pick",
+  "m": "PERSISTENT entered your swing picks (score 65, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "New pick",
+  "m": "CHOLAFIN entered your swing picks (score 65, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "Data check",
+  "m": "Checked against BSE: 22 match, 3 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "Data check",
+  "m": "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart"
+ },
+ {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "Data check",
+  "m": "Kept without tag: PERSISTENT on 18 Dec: NSE 6429.00 vs BSE 6322.50, 1.7% apart"
+ },
+ {
+  "t": "2026-12-24T00:55+05:30",
+  "d": "2026-12-23",
+  "k": "News",
+  "m": "News: headlines found for 9 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-23T02:29+05:30",
   "d": "2026-12-22",
   "k": "New pick",
@@ -196,47 +238,5 @@
   "d": "2026-12-16",
   "k": "New pick",
   "m": "UNIONBANK entered your swing picks (score 72, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-17T02:59+05:30",
-  "d": "2026-12-16",
-  "k": "New pick",
-  "m": "ULTRACEMCO entered your swing picks (score 66, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-17T02:59+05:30",
-  "d": "2026-12-16",
-  "k": "New pick",
-  "m": "WIPRO entered your swing picks (score 62, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-17T02:59+05:30",
-  "d": "2026-12-16",
-  "k": "Data check",
-  "m": "Checked against BSE: 25 match, 0 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-17T02:59+05:30",
-  "d": "2026-12-16",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-16T11:46+05:30",
-  "d": "2026-12-15",
-  "k": "New pick",
-  "m": "LT entered your swing picks (score 72, Breakout with volume)."
- },
- {
-  "t": "2026-12-16T11:46+05:30",
-  "d": "2026-12-15",
-  "k": "New pick",
-  "m": "DIXON entered your swing picks (score 66, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-16T11:46+05:30",
-  "d": "2026-12-15",
-  "k": "New pick",
-  "m": "INFY entered your swing picks (score 60, Pullback to 50-day average)."
  }
 ]
