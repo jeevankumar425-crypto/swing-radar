@@ -1,12 +1,11 @@
 {
  "ok": true,
- "time": "2026-12-24T02:21+05:30",
- "asof": "2026-12-23",
+ "time": "2026-12-25T00:50+05:30",
+ "asof": "2026-12-24",
  "notes": [
-  "Checked against BSE: 22 match, 3 not tagged, 0 removed.",
+  "Checked against BSE: 23 match, 2 not tagged, 0 removed.",
   "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart",
-  "Kept without tag: PERSISTENT on 18 Dec: NSE 6429.00 vs BSE 6322.50, 1.7% apart",
-  "News: headlines found for 9 of 10 picks (simple keyword check, not a full reading)."
+  "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
  ],
  "error": null
 }
