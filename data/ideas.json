@@ -1,258 +1,21 @@
 {
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "swing": [
   {
-   "symbol": "MOTHERSON",
-   "close": 166.12,
-   "stop": 162.17,
-   "target": 180.78,
-   "score": 69,
-   "parts": [
-    100,
-    25,
-    100,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 51, volume 0.5x its 20-day average.",
-   "verified": null,
-   "headlines": [
-    {
-     "title": "Samvardhana Motherson International Limited (MOTHERSON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSjdnaWk5SjNyVWl3WjZOZXN6WGgyY2lJNUFVUTdaRW5WNUtYc1RrYXgxRkg3cGExUy1KdU1OUS1aUFlqRmliVUllb1JmRTJQSU1JcDNwWHJ5WHlY?oc=5",
-     "source": "Yahoo! Finance Canada"
-    },
-    {
-     "title": "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ2pYZTRKeEFsZ295ZWs2Vi1MY00yd202TG9ScW5PSG4zN3UtR1Atb0lfbzZpNE1pT05pUjd1UlprYkZKNjB4Ry1mYi1NX3FYZ2hFejhoUXNfMENZeGFka0psVkp5QTR2WExsaklUTXFyX01mbklaZUc4T0tqVU9Lek9wS21vUGdNa1JudjJfR09jbE1sMC1XSVZYMEtWWFhxdk51WVJ1RDMxSWpPUWs2V2tXYzNJdlNDX0hUZTVEODhiUmwzWXF0ZnhyTV94aVQ4WHV5cjBtNTBISzVpYjAtNEZUT0FvWFFXV3J3RFVGemV3LVF0aHFMSHR0X2N5ZXh5cWM5ZXVUMmVQaG85clJmODVKWdIBmAJBVV95cUxNT0RVYkxGMFYzVUQxeHcxNE9hb1NoUjRiUzRjSHg5d2FNRVpHMldPRkNTbmV6RGU0dktWSlNqVGhiUjgxc2I0amJ0elVrek9OOTZTOUx6NFNVeU5oellXWlZGM3U5R3k0azZQVFZ3YnJLaVFDWkxSaFdsS2lUdld4YW93dlZ1Z0NibmU2Q3pFVF84RjFQdXJpNmh1ODBVTVFXUFNMUWV2cy1WYW80WXUyT0pQaVpQdTNJQ2ZWN04xTWx3UUNpNTBQVjVWTWhrMURjT1FmWXIzSHFIZmIyMWEzZnozaWRJbVpRaE95cGZXcEsxSWRiRzRsbDlXS3l1YzY3SnRxU1BIMDRLeTkzbDdJX3duR0ZtWkhO?oc=5",
-     "source": "Livemint"
-    },
-    {
-     "title": "Samvardhana Motherson schedules investor meetings from Nov 12 to Dec 9 - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2hZSUM0X1JlYzlDLUlMWFd3ckh5MWlyWlRGczVyRTVza3ZYdnRrRS1GTG1ScndORWIwcVVrTk0yc2d6ak16RkdfZFdhcmljT2poN011UGwtVXNLQVZnQlp2S0w4NEVnS3dwUmNGNzZpTnNIYmtKX0lzQXBPLUhhaHB6bjEyOGwzOWhvZGpTZ0pEcTZJVi1nS243TVExT1Awd080cXJadEVYNUFsQTRKbzhOMDZIMmdmZ240?oc=5",
-     "source": "scanx.trade"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "close": 1309.9,
-   "stop": 1293.2,
-   "target": 1378.77,
-   "score": 68,
-   "parts": [
-    100,
-    20,
-    100,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 49, volume 0.4x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "JSW Steel Ltd Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwb19YYVl2TnE3d3JTc3YtUXhTUlRVajZCaWVjWGZFaUVlWHVnTmp4bmZ2MDVMbjZ0alh4RnRGVVFMalRkNEJKM2hfNlBoUWd3Sk1mSC1laHdQSXAxSy1fWEpjdjB4ZEJqTFE?oc=5",
-     "source": "BusinessLine"
-    },
-    {
-     "title": "POSCO, JSW Steel sign $7.3 billion deal to build steel plant in India - DD News",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkI1VXEyUUFySjRsMVNjSG11elh0M01tWDAzbmthWHRpYklCME9zTURmLXlrN1NNa0ZScWkyaUNQZ3prbVlLdnQ3QlQyNkxjQmozel93NDN1bnl2NnNlMnhUZDJkTFU3MFRfSndHenJyc0NnS082WnBCbktkazNSYkpPNnVUNjFrd1h3T1hyQUs1bTBMdHV5Zg?oc=5",
-     "source": "DD News"
-    },
-    {
-     "title": "Odisha will become the 'steel capital' of the country, Honorable Chief Minister Shri Mohan Charan Majhi has joined the inauguration of the construction of JSW Mega Steel Plant in Paradweep. | Chief Minister of Odisha - Chief Minister of Odisha",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXJpbzluVjdVWWNMam9xQjBZUFd3a05LQnhndkthSTJWT3ZLdExFRHZMVlJYSDljMGlEZS1hVHJoNzdFUm1mNnZwa0FocWRsTkFjNFZMYWVXMk1BdlJEYVdXS2tnUVlOanVZMzRrWi1UY3NGQmh1Z1J0Y2JfZzNkeTZBUHpiN05TUUxybFpwVm9GdldVNTVmak5abnRuVmFDTFlJTW5HR1pfa09rZkVXeURJUWFKTTJib1RnLXRuTGc?oc=5",
-     "source": "Chief Minister of Odisha"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "SOLARINDS",
-   "close": 19680.0,
-   "stop": 19250.0,
-   "target": 21274.29,
-   "score": 68,
-   "parts": [
-    100,
-    22,
-    100,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 50, volume 0.5x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Solar Industries India Share Price Today: Price Fall Review - Univest",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnpaZXVLX1lJZ1ppZEE3QzJMQ2FKaHl1UjRrVlNpV2l2SWVuQlFrOUgwVkcyRFVqUVJFaEFoV09hdzFOaFhSS1diZlJfVzRKb21Dcng2bTFKaF80OHFuUTRSaUZKUXpqVGFwU3lwZkM0T2U2WkpiZHdVajU4Uk9qSnNhSGxEZw?oc=5",
-     "source": "Univest"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "DRREDDY",
-   "close": 1358.5,
-   "stop": 1294.4,
-   "target": 1471.54,
-   "score": 64,
-   "parts": [
-    100,
-    69,
-    38,
-    47
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 49, volume 2.2x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zSVhMclV3N2dOMVJfcHNVbWN1LUhfYWFxQ3gzMjMxamNNaGhDOEt2bEQ0NGhXU2paSVEwVWpseW1ZZzNRUm5XSkRiSm9TMEhBVkRmNzdGYTVkeC04QVZMY0NUYlhGX2Z3cm1iR2ZzSQ?oc=5",
-     "source": "Upstox"
-    },
-    {
-     "title": "Erez Israeli resigns as CEO of Dr Reddy\u2019s Laboratories - Exchange4Media",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0hFRDBXTGVUZlJydnVOSEpZZnFIdWN5WHh0ZzRkTDJuUUFpNTB4Ykx2ZHRCQkJiUUpQcG4xbF9ObjJZOHNsLWUyVkxGczZPNXQzckNKcXp5NXJwSUJpdXo4UVZnQTlrUll2UFFWakl3dUxLZVoyRHcyMllpMTVBaGFXcXRIQ1ZkSmwtVnVLbjBNdUEtODlZQ3hMVWVxOEwxT0FqWld2LThmYnpGaDYtMV9wY0w2VXpE?oc=5",
-     "source": "Exchange4Media"
-    },
-    {
-     "title": "Erez Israeli To Step Down As CEO, Dr Reddy\u2019s Laboratories - BW Marketing World",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjNNUHpwaUVGeG4yZGpKQk1qNnN4VFBhNWJtR1Q2RHFNMV9OekMydkxLUFlOLXRKSXVoUnJISVM2SFRDR0Y0MjkzUzZ4TlhrRDI0T3NQdE55YVJ1R2dGU2hXQmZpeElYa19TNG9EbVY3UjZRN2pOcDBXSW1lc3J1cVFFNWxWNHpYblkzY1VTaW9GVGg1OEdzaVNTWHplb0lLcEw1WWhYaw?oc=5",
-     "source": "BW Marketing World"
-    }
-   ],
-   "flags": [
-    "Erez Israeli resigns as CEO of Dr Reddy\u2019s Laboratories - Exchange4Media"
-   ]
-  },
-  {
-   "symbol": "PERSISTENT",
-   "close": 6108.0,
-   "stop": 5982.0,
-   "target": 6625.82,
-   "score": 63,
-   "parts": [
-    100,
-    13,
-    100,
-    38
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 46, volume 0.5x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Persistent Systems allots QIP shares at \u20b95,550; SBI, ICICI lead demand - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU5fTXExNmpKZ2h1dDZZS1JIWFFPVHJfbXNRWnE4cDhhRXdOUVNwaTRvZF83OUhvcHhmTjFfQlJNSEZIVllycXhCakpLUnZKTXhGSS1PaDdBblgtN0VjZXREcV84VzNKMGpRSXlnd2Q1ZGs0Wl9SZVNpU3R0N1hwNkNuMFpFVnkxQkpZbXBWREJrb2JwUWZJUHFablhJLWVDYTZUUmM0RGt1dVlySE9WSkFDdw?oc=5",
-     "source": "scanx.trade"
-    },
-    {
-     "title": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despite Global Tech Rally - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XOG1iMTFJTk5hUmVKOFd0dkFYR01IRzk4Vnp2RE15X2dlWjkwWVdRSDl1MlF0OElnUHRXcGVHbXgxU1EzaGUyRFdKbkRlOHpsaEFYd2RWXzhwMjg1MzVFWDd6RFJkWndpOTRWMTl5TV95SElYNmpzSw?oc=5",
-     "source": "Kotak Neo"
-    },
-    {
-     "title": "PERSISTENT Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03ZTZTYkRWMmhCbHAtaXluVDNJWDJNZEtvSUhHd0ZreDZTTU9yOTVaeDNERHZ1MUV2M29iUWpJbE5KU0NnSXVFLVZfRnpuVzVONzcyYlpiTEVfTkpmZ3NJaWVaN3E0dTNVbkh3M3ln?oc=5",
-     "source": "Equitypandit"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "GRASIM",
-   "close": 3126.9,
-   "stop": 3040.5,
-   "target": 3341.49,
-   "score": 63,
-   "parts": [
-    100,
-    28,
-    74,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 52, volume 0.8x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "GRASIM Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rMEtxaFBUNC1CaWRTOUdjUGdTTWYxejk0U0JQbWlvUi03TVdacVYtUFZjbTlLLXlhUFB0bVZjZVpzMUo3NnVBMmVxY194X28zOF81MDJENkx6ZW5zbzZRMjdmUDRHMVZE?oc=5",
-     "source": "Equitypandit"
-    },
-    {
-     "title": "Grasim Industries to raise up to \u20b91,380 crore via NCDs from ADB - BusinessLine",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUY0MXEzdmpNUFNXaF9jVV9rYjRjZlMtTVN4VmNVSC1KcXQwbzc3OVhTeThlRzlUbklERExZVGltTXFWOF9ZMWQxZTB1UGx1azN6MzFUNUVtVGp4c2lPZkhQUGE0Z2FMZmtHT09VblZoWTV6Q0pvVXhUektfWVI5R1JUMzNESWpPbFlQRUY3bG1BVWxySG9jRC13ZmJQZGpsaFFlQ2F6cDIxY0ptWllWNjc5VzVCZS02WnRabHlJNWFhSGxfcXM4ZDVmZkNHTTdkLXU0MlRZWdIB3gFBVV95cUxOWm1RWjBSMUdjSXBmeFRuQVlJM1JHWXdYM0ZJZnE3WHB0Zml0SGtFTUxEdG5yaXMxOFpIblpISXVIMXNId0FaNHVVT2VMY1RsdlhZNGQ3NU5ITlNxZ1dIM3p6c0FGRC1DZ1ZKTTZWbTNBbElrMjhsTEl0U3VZaERoWVl3bW8wTXItYUNyY25LSFA2eF90NmFPUDJVYUdxcDFaZ25nMzRweGR0SzNwZDF5QzRrZnhnZVctcnBzcWVsSnlRdGFvTlRvSmVZdnd3ZHNDMmc4TGFweWtWb2ZpVmc?oc=5",
-     "source": "BusinessLine"
-    },
-    {
-     "title": "Grasim Industries plans to raise up to \u20b91,380 crore from ADB via NCD issue - Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcURwSkl4TVBja05LaFZIaVhiWGdpWm1oOXFrQ2tiWWdzaTFpZTl0Q1Y0WWZtbkhMTjI4b2ZxMEoySUZPS2hVeTNrZHNnOHFqbnd6cDRRUUx0Z21WVXBTSHBlTXdXTFVjaXY2Q0NNcklMTlRHb3ItbnVvVGZfa0V6SThXMkJBQ3VZc1NXLWhoc1p3TmlVYkd4cWNZVnFqUThyWmN3anh6WXBIejNlTmxMMUI5aFVWUlVlMUw3MGFaZ2JjWkszdlBWcElGQ2FhRy1qMnlhSURqaVFpd9IB3wFBVV95cUxOSVREMTdzZTBKbjIwdlV2SFZJUU1oVElnTHJMWkNpSmYtVTJqVmRWMXlDYXB2ck5MTEl0TU8tT0lfaHhXVHF1RjRIbTE0d2JYdTYwZGpodTJSMXduQUQzbEFIWnc2S29xWTc0MGVHNE5uU1lPVllxWExlWUVlVTM5a3l5d2FvWTlyLVk2b1g3MlJZeV9vVU5RQWRWdUJiTnZfUnZ6NlZCdEtDU3B5cURZS09FTjd5Vkh0QURyVmx5OGNnVEJnd2tMUndETFc5Z2NwWXRRbWxJd0VnRGdjNnhv?oc=5",
-     "source": "Business Standard"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "MARICO",
-   "close": 958.4,
-   "stop": 930.6,
-   "target": 1016.45,
-   "score": 62,
-   "parts": [
-    100,
-    44,
-    54,
-    50
-   ],
-   "pattern": "Near 20-day high",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 59, volume 0.4x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Marico Share Price - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lNWtHUUR0ZWM0TlNFVTVBaW1aSnZIeDBYUXY2OWY0TkRBQVRYaGpiaTFPR3dBZXd0ZW54NlhUX1R2VEVfODlUSVp3TU9HUWlxd1dkZHN1VVdFQXYwOVE3b001UQ?oc=5",
-     "source": "Upstox"
-    },
-    {
-     "title": "Marico Limited Market Cap \u2013 NSE:MARICO - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QUm41SGVsSVN0X2NvODh1VlAwNWFDREZld3RwYUY2RnFLbnpkLTBzazVrTEZfSmpVRVZQdDZBcFRaYkFja2phUzJKclpwTU93TnJieVdueXB4UV9DRDhDTEJRaGNpRk5uYUZ4MDl3YUFaSEpWRlAyaQ?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "title": "Marico Limited (MARICO.BO) Seasonal returns chart - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04d0Fldkxkd0JoYmZXby1rUUs4dWRfUHhpczJpazItdERHdk5xekUybWFPZnB5VGZPVDlUTTR5TzA2OU9Nb1hfdE5oTFFTSEtlTXdtbVlad2VrMFJJY2dIam80OWFQejVz?oc=5",
-     "source": "Yahoo Finance UK"
-    }
-   ],
-   "flags": []
-  },
-  {
    "symbol": "EICHERMOT",
-   "close": 8439.5,
-   "stop": 8198.0,
-   "target": 8887.89,
-   "score": 60,
+   "close": 8400.0,
+   "stop": 8261.5,
+   "target": 8838.86,
+   "score": 75,
    "parts": [
     100,
-    45,
-    43,
+    49,
+    100,
     50
    ],
    "pattern": "Near 20-day high",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 64, volume 0.6x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 62, volume 0.8x its 20-day average.",
    "verified": true,
    "headlines": [
     {
@@ -274,71 +37,316 @@
    "flags": []
   },
   {
-   "symbol": "CHOLAFIN",
-   "close": 1753.0,
-   "stop": 1701.0,
-   "target": 1868.76,
-   "score": 58,
+   "symbol": "MOTHERSON",
+   "close": 166.5,
+   "stop": 162.17,
+   "target": 181.53,
+   "score": 70,
    "parts": [
     100,
-    21,
-    61,
+    28,
+    100,
     50
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 49, volume 0.3x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 51, volume 0.9x its 20-day average.",
+   "verified": null,
+   "headlines": [
+    {
+     "title": "Samvardhana Motherson International Limited (MOTHERSON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSjdnaWk5SjNyVWl3WjZOZXN6WGgyY2lJNUFVUTdaRW5WNUtYc1RrYXgxRkg3cGExUy1KdU1OUS1aUFlqRmliVUllb1JmRTJQSU1JcDNwWHJ5WHlY?oc=5",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "MOTHERSON Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVUJ6NjNNczFMQ1RrSnE2clRTOHdPeS1RRXM1U0F3UU5PbS1SU29pUUJWemdveW5KTXZoVW5peG9mdDlvV1JtR3hudEVuTHp4SEN6b3JGd2F5R2d6YWNZQUxyc2NaNGpuOHc2Tw?oc=5",
+     "source": "Equitypandit"
+    },
+    {
+     "title": "Samvardhana Motherson International schedules global investor roadshow - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEVkWmQ2Q09yUUFCNy1TeG5TSE5CWkEydTBxcEdTT0xHS2Y5cW1DXzZaZ3lHWjE2c2ZqRm8wX09TT2UyZ1pWNEJkdlRnczFIMFZRWnE2aml1a3Q0SDNfSjZGOUR6VWlHMEhVZ1JhX3p6VFZ0alBWYjN0VXlKMWpFUW9RN3NSRmF4TTduU3VZaU8tTFdBb05vaFV5dkphNTllMHFnYkZIeXZfMzljWEJwbkV4cnBIZ2th?oc=5",
+     "source": "scanx.trade"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "GRASIM",
+   "close": 3109.4,
+   "stop": 3040.5,
+   "target": 3316.68,
+   "score": 68,
+   "parts": [
+    100,
+    22,
+    100,
+    50
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 50, volume 0.7x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "Cholamandalam In & Fin Co Share Price - Live NSE: CHOLAFIN Stock Price & Chart - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hdU1Kd2JqMS1GWkpIUURjdDd0QmUwcDhob3Y2UmZtWWdaMGlVQThkVEFFalJvQnEwU1lJdkQ0bGVxRFRsbF9vZmdITEYyZE5vS0hUdHgyWmtiRlhLMEhUTlg0cVQzMXpEclBJdEdfcw?oc=5",
-     "source": "Upstox"
+     "title": "Grasim Industries to raise up to \u20b91,380 crore via NCDs from ADB - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUY0MXEzdmpNUFNXaF9jVV9rYjRjZlMtTVN4VmNVSC1KcXQwbzc3OVhTeThlRzlUbklERExZVGltTXFWOF9ZMWQxZTB1UGx1azN6MzFUNUVtVGp4c2lPZkhQUGE0Z2FMZmtHT09VblZoWTV6Q0pvVXhUektfWVI5R1JUMzNESWpPbFlQRUY3bG1BVWxySG9jRC13ZmJQZGpsaFFlQ2F6cDIxY0ptWllWNjc5VzVCZS02WnRabHlJNWFhSGxfcXM4ZDVmZkNHTTdkLXU0MlRZWdIB3gFBVV95cUxOWm1RWjBSMUdjSXBmeFRuQVlJM1JHWXdYM0ZJZnE3WHB0Zml0SGtFTUxEdG5yaXMxOFpIblpISXVIMXNId0FaNHVVT2VMY1RsdlhZNGQ3NU5ITlNxZ1dIM3p6c0FGRC1DZ1ZKTTZWbTNBbElrMjhsTEl0U3VZaERoWVl3bW8wTXItYUNyY25LSFA2eF90NmFPUDJVYUdxcDFaZ25nMzRweGR0SzNwZDF5QzRrZnhnZVctcnBzcWVsSnlRdGFvTlRvSmVZdnd3ZHNDMmc4TGFweWtWb2ZpVmc?oc=5",
+     "source": "BusinessLine"
     },
     {
-     "title": "VAIBHAV VYAPAAR LIMITED Share Price - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QXpqZVlXeWdQelNaUVRHNTlrMlVIcDBJS0hac1pGQmhWMldZZXBlakZJMG5ucmdZcF9ndkF4cTVrY2Fqa2FUQVNsQ19JVDNoUy1saXVsVGJrS21uZWZVTDktY1VhcjVuY3JHYm9iRQ?oc=5",
-     "source": "Upstox"
+     "title": "Grasim Industries plans to raise up to \u20b91,380 crore from ADB via NCD issue - Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcURwSkl4TVBja05LaFZIaVhiWGdpWm1oOXFrQ2tiWWdzaTFpZTl0Q1Y0WWZtbkhMTjI4b2ZxMEoySUZPS2hVeTNrZHNnOHFqbnd6cDRRUUx0Z21WVXBTSHBlTXdXTFVjaXY2Q0NNcklMTlRHb3ItbnVvVGZfa0V6SThXMkJBQ3VZc1NXLWhoc1p3TmlVYkd4cWNZVnFqUThyWmN3anh6WXBIejNlTmxMMUI5aFVWUlVlMUw3MGFaZ2JjWkszdlBWcElGQ2FhRy1qMnlhSURqaVFpd9IB3wFBVV95cUxOSVREMTdzZTBKbjIwdlV2SFZJUU1oVElnTHJMWkNpSmYtVTJqVmRWMXlDYXB2ck5MTEl0TU8tT0lfaHhXVHF1RjRIbTE0d2JYdTYwZGpodTJSMXduQUQzbEFIWnc2S29xWTc0MGVHNE5uU1lPVllxWExlWUVlVTM5a3l5d2FvWTlyLVk2b1g3MlJZeV9vVU5RQWRWdUJiTnZfUnZ6NlZCdEtDU3B5cURZS09FTjd5Vkh0QURyVmx5OGNnVEJnd2tMUndETFc5Z2NwWXRRbWxJd0VnRGdjNnhv?oc=5",
+     "source": "Business Standard"
     },
     {
-     "title": "SVATANTRA MICROFIN LTD Share Price - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iTWY3QlpFZHpTU1A1UnYwMWRmZ2Z0TzJmMG4zRG9pNXU0LWVRS0k3MmlHd0RoXzZFTEpmWFVOVHhNUERUM0FrVG1yb2JJQUJSTTIxcFVVa3hHYlhBRHdncEtYbFVoOWxEWXFjeTJB?oc=5",
+     "title": "GRASIM Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rMEtxaFBUNC1CaWRTOUdjUGdTTWYxejk0U0JQbWlvUi03TVdacVYtUFZjbTlLLXlhUFB0bVZjZVpzMUo3NnVBMmVxY194X28zOF81MDJENkx6ZW5zbzZRMjdmUDRHMVZE?oc=5",
+     "source": "Equitypandit"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "close": 1318.9,
+   "stop": 1293.2,
+   "target": 1389.23,
+   "score": 67,
+   "parts": [
+    100,
+    32,
+    87,
+    50
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 52, volume 0.9x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Odisha will become the 'steel capital' of the country, Honorable Chief Minister Shri Mohan Charan Majhi has joined the inauguration of the construction of JSW Mega Steel Plant in Paradweep. | Chief Minister of Odisha - Chief Minister of Odisha",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXJpbzluVjdVWWNMam9xQjBZUFd3a05LQnhndkthSTJWT3ZLdExFRHZMVlJYSDljMGlEZS1hVHJoNzdFUm1mNnZwa0FocWRsTkFjNFZMYWVXMk1BdlJEYVdXS2tnUVlOanVZMzRrWi1UY3NGQmh1Z1J0Y2JfZzNkeTZBUHpiN05TUUxybFpwVm9GdldVNTVmak5abnRuVmFDTFlJTW5HR1pfa09rZkVXeURJUWFKTTJib1RnLXRuTGc?oc=5",
+     "source": "Chief Minister of Odisha"
+    },
+    {
+     "title": "JSWSTEEL Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pV1JXb01mdGhtczY5YVRrNnM2ZjlCMmpocjlhbHFoZDI2YjAyUmdPczl3UjM1Z0IzSHNzbURRYmEtRUxLX2pTX1ZHRDJyVlc2T1pPbWF1dWcwdGpWbHpxZzh1ZlEySFFzVVRR?oc=5",
+     "source": "Equitypandit"
+    },
+    {
+     "title": "JSW Steel Q3 Results 2026 - Find JSW Steel Q3 Earnings Result | JSWSTEEL Q3 results - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pOHNtYVFVQVBUbW9aN0JjeEctNXNtWU1NYUppaGdfd2lxbXFhWWphNjFmV2Ruejc2TV9TcnBjbGl0cG5JODVZTHdDWE5iUlJybnRsWlZqMkRDRmZhczN5S1FEUGx5SzIyR1FmejFvX3hfV2o2ZGtfUS1KUmNIcTA?oc=5",
+     "source": "Livemint"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "PNB",
+   "close": 142.15,
+   "stop": 137.85,
+   "target": 155.19,
+   "score": 67,
+   "parts": [
+    100,
+    17,
+    100,
+    50
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 47, volume 0.7x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Punjab National Bank Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50blo2d1EtRy1xUTd2UmhPSlk2RHNRdjZQVk56RnZMendvZi1oOW5VbGVhdHpTd2lublFHTzczdmtBdWVaYUJHUWRWTk1zclJ6cFlZMjhYV05RaDBxd0ZzNFFXUjVNTlNpbVo2OUxyUThrbFk?oc=5",
+     "source": "BusinessLine"
+    },
+    {
+     "title": "Punjab National Bank (PNB.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9peXIyeEJZamIteHZfcHlzODI5ekRhdWN2TS1sZVlwYUVFNUJQelN1aEFDY21fOWNWUXp2MUlVWWtGeFZJRnR0MmF6UnVITUVBN292bg?oc=5",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "PNB Share Price - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
      "source": "Upstox"
     }
    ],
    "flags": []
   },
   {
-   "symbol": "MAXHEALTH",
-   "close": 1120.4,
-   "stop": 1081.6,
-   "target": 1210.08,
-   "score": 53,
+   "symbol": "SBIN",
+   "close": 1085.1,
+   "stop": 1061.9,
+   "target": 1154.51,
+   "score": 66,
    "parts": [
-    70,
-    50,
-    66,
-    26
+    100,
+    15,
+    100,
+    50
    ],
-   "pattern": "Near 20-day high",
+   "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 62, volume 0.6x its 20-day average.",
-   "verified": null,
+   "why": "Above 50 and 200-day averages, RSI 47, volume 0.7x its 20-day average.",
+   "verified": true,
    "headlines": [
     {
-     "title": "Max Healthcare Institute Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmZ0dnBZVzg0dzBwLThqS1hURUtYaUIwNkI3ampTRThGVjVXcC0tV245a3BtUE5TRUFtVnBwcmh5c1VJeGcwOXhQckFWMXI3a2RKRlJnUVRFcFpGSGtqeGVvMWtyZEdrbXpmak9BVXRNYkdJQUluaFJZbDVDRVN1Wk8wZXhGejBVR3Vibw?oc=5",
+     "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+     "source": "Bloomberg.com"
+    },
+    {
+     "title": "Stocks To Watch Today: Ashoka Buildcon, Mazagon Dock, Waaree Energies, State Bank of India and JK Cement - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORWxLQm9TdnZEcWdrV0dZc2FoXzRiLTI4N3VULWwxOU9QY3NhcnhNTzJsVVVSZzJJNDlYNDdWbGY4cU9zbHJUUGZqTlh5NHM2X0RhaWZxWUVVeEFKdGoyQ3dvU080OENVeDZKZWU0SjIwSEVHLXVRZDJXeGRXb0dsU0U2d3pUcWRfWGZzaFo5SWJub2FrbGRPYjZvYk9lWmxIbVFSR09TX0JQU2ZZVTFOUWZ3S2tUUU5PaVBrMzVCM3kzeGNRSk5OdWF2QjlUT3ZBWE8xM3VuZXVIY0pi0gHkAUFVX3lxTE1ycHluenV4ODNaYjNEcDQ5cjdSZWJncmdKOC1HTF9GZmJPbk5hTzNNMjRSLTBKUC0tTnpXdDFCZUtPczhFclk3ajlBTkZ2OTl6UVV4NDU3cUw0LUJuZ0xsZUpfM0FVdGY3QXBlQTZCQXFCQnN6Z0tNN2lMSXBrcE44NFRId1VzXzVjbFJpOU42a20yWndtZFNfRGFFcGhDSzc2VWdreVBCWEczU3Q1eGgxbElRc2daVFJMNmJINkNSRy1ER1RuTjBvd1FqNVBiUU01eldqZlFUTE9JM0piSVk4MVAxbw?oc=5",
      "source": "NDTV Profit"
     },
     {
-     "title": "Max Healthcare Institute Share Price Fall Streak Today - Univest",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFhpWldEYXExUExwMWxOd04ySEJPNVVFZnJSUjhzb2ZBend5aGNJQ1hvX3Vfc2tuU1Y5ZU5neTZuWW4wblJhQ1dyWUExZ3hVOWd1bWU1RV9Bek95N0I2eGlLZUZVcGVkUEZQRFY3eE9iV1I4a2todEF4V3ljN3YwUzJYOHJoU0FXV0paMzJ6a18?oc=5",
-     "source": "Univest"
+     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+     "source": "Livemint"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "SOLARINDS",
+   "close": 19880.0,
+   "stop": 19250.0,
+   "target": 21437.86,
+   "score": 64,
+   "parts": [
+    100,
+    30,
+    74,
+    50
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 53, volume 0.7x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Solar Industries shares close at day\u2019s high as company bags \u20b93,400 crore order; check details - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYXNnbG85Sy1xd2huS3dhd1RjeWJwYlRTaTc1MER2amRSVjZLZkxrQ1V0Zl9QMzIxZTFjd1E2QjRvTjZhQjhfYWRoV21rUHA4UnhsZG1OUlRwZzdRUHRyOWxDWmNETlRiTTJ5QVZOcHZjTnYyMmRySlE5cEJPa25sc3dyRExjOTVTX2FTNHRibloyOU5aTkN6R2IySVpuOTNxcS1vempWbVJXZjZ3OUY1ZGlQeExwa29IUWNfQlE0Z3RCXzZDYTF2b0Y0UktkSGhYTDR6SndmS3kxUFl0dklZQUdnR20?oc=5",
+     "source": "Upstox"
     },
     {
-     "title": "Top gainers and losers, Dec 23: Cipla, Eternal shares surge 3%, TechM falls 3%, Max Health down 2% - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWlpjZFlscy1UV2trdjRJS2ozdnRpbnNBcGF6bEw3UHR4MW1TXzJHNzJlSzhFc1UxZGFkY1UzUWp0T3FlS2lNY1J1OXRybEZVb3V4bmloZUoxSDVKTGU2ZUw5bTZ2TFFGc3RUZ21Oc25HdkNjQWhxZjlPbDlNYzZtbGJkc2h3bEhCS3NZenV0VkhEWGtRcmN1SFF3dW1OOUVfbS11N2UzcDRSTUtqYnJXelhHSVUzV0syT0Vxa0NfcWkzQnhtZGZJM095Q29FUGt0RExRclBMUHZOS2ZMX0xjRUYxUHI?oc=5",
-     "source": "Upstox"
+     "title": "Solar Industries Secures \u20b93,400 Crore Defence Export Orders; Shares Rise 0.66% to \u20b919,810 - HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT28yUE9oVGpUV0U3WWc2M3pNV3UwRHVHVFhKWUxzR0tGM3pFRnlpQTVyeHB6Xy1pM2lwdjJESjYxOFBBWlFLdkMyRms1RjItMjdDdlNtQkRQNm5iVVotTnh3TlY3aXpJZUpFaGNTOHVOTlhUMjRyMVpEeUlPeHNKaVN2U0tuemxSR2dTZWdmVFVqUnJPeU9XLXpBMjE0Q1hsem9tcWhSb2lUa0hqcG53ekdPT0h1aXo2dG9J?oc=5",
+     "source": "HDFC Sky"
+    },
+    {
+     "title": "Solar Industries India to Close Trading Window From January 1, 2027 - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVVkc3FjOG1mRGU2WW9uQWtMYUJ2eVRjNWIweFBHQWduU0tIVXZpT0tqbTM5VFFSNGVlV0hEQ1kxdUM5VzRTUDd6eEc5RTZ0Q2hQUUx0SHFvU0lGWFFrUXBrREM1Zzg4aWJFVDEwMGtJODFlRjk1WVpWX3M1bDJGbEl5X1N0cTRlUC1uX053Sy1hX3Q3NTBsTF9fM3BNc0Z0OFFqTHlMbjQ3OVFTeENKT2JQUVdKWTFZSFE?oc=5",
+     "source": "TipRanks"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "CUPID",
+   "close": 379.3,
+   "stop": 366.72,
+   "target": 454.78,
+   "score": 62,
+   "parts": [
+    60,
+    51,
+    100,
+    38
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 40, volume 2.1x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Multibagger Cupid jumps over 8% ahead of F&O entry; expert shares outlook - Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVF9EbXAyT1pYckg3VElLYUs1MjhvWUVFLVdqRHdzSHcwaXJWMjMyVjd1Z2M3QmxsMjROa082Mm41aXdYLTJaVTJkZ3h0Q0t0Um9JS3ZNNVZMRlBrV255NkdoWEJYZjMzeXhYdzJYWFpSakM3WDE5LW9ad3Y2OGI0MGFxeDdrSm9talNKRTRXOFUwYmI3M0ZvcVFVeFhYMXRUVk5EV2J0RmpxNmtVN09kVVZMbHg5STVvNEhZMG1LdG5OcUs3Vmp6MWNmSy1aQmg3MkZOS9IB2gFBVV95cUxOWDRabTVMRUZhMjlYbm5XaE5pRm1sbnU5TVhMck1mVFRtYk51WGJfa2hUelV1b0d0Q2xmcGZ4ZXdNMURYbkVKa2E3OUw5cVpJcGtqS3BJRXdkZUJDNjlZSXE0ZGIzdlNpai1BWUZHTG1nMWdUN0R4YTFmRTBmcnhtU2Y2dFZaSWMwdVFUeTY4Z0hZV3VZU2JCSWtOamIyWC0tVk5HeXVQRXgtNEtlQVZTTjdwTHA5WmxhaURhc3l3cEpSbjRJUTBRME8yMjJnZnVKTXlLbzFOaHhzUQ?oc=5",
+     "source": "Business Standard"
+    },
+    {
+     "title": "Cupid Shares Falls 5% Over Profit Booking and Upcoming F&O Entry - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUY3SV9wTXhlWklJU002eVdPZXZFc0QxOFhVQWlZcy1rNVEzRWFvRjhOOTRJR2xGaGlKTkNfYTYyUTFFX01pSUQxR1h6ZWpwTWZDT0RvVndZNlN4R0R0X3hTV3Jha1I1RUNwWTdVRlZpOWVoUzc2eU9od2J3b3JQTFlOU3RqNVNvb19aN0FkWWZBZ2gzQlZZ?oc=5",
+     "source": "Equitypandit"
+    },
+    {
+     "title": "Cupid Ltd \u2013 Share Price, Fundamentals & Ratios - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNckFsNVNPX3Q0N2lxYUoxVXlWcUx3aTREQTJ0TUVwNU9ORll2ZWNhZjZ1ZXBBZmRZbklBTHozTFNsalBnOEc0WlVqamJTQ3pSMEtLSDF0bkkwak1lQkxTSg?oc=5",
+     "source": "Multibagg AI"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "PERSISTENT",
+   "close": 6108.0,
+   "stop": 5982.0,
+   "target": 6611.04,
+   "score": 60,
+   "parts": [
+    100,
+    13,
+    100,
+    26
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 46, volume 0.4x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Persistent Systems allots QIP shares at \u20b95,550; SBI, ICICI lead demand - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU5fTXExNmpKZ2h1dDZZS1JIWFFPVHJfbXNRWnE4cDhhRXdOUVNwaTRvZF83OUhvcHhmTjFfQlJNSEZIVllycXhCakpLUnZKTXhGSS1PaDdBblgtN0VjZXREcV84VzNKMGpRSXlnd2Q1ZGs0Wl9SZVNpU3R0N1hwNkNuMFpFVnkxQkpZbXBWREJrb2JwUWZJUHFablhJLWVDYTZUUmM0RGt1dVlySE9WSkFDdw?oc=5",
+     "source": "scanx.trade"
+    },
+    {
+     "title": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despite Global Tech Rally - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XOG1iMTFJTk5hUmVKOFd0dkFYR01IRzk4Vnp2RE15X2dlWjkwWVdRSDl1MlF0OElnUHRXcGVHbXgxU1EzaGUyRFdKbkRlOHpsaEFYd2RWXzhwMjg1MzVFWDd6RFJkWndpOTRWMTl5TV95SElYNmpzSw?oc=5",
+     "source": "Kotak Neo"
+    },
+    {
+     "title": "PERSISTENT Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03ZTZTYkRWMmhCbHAtaXluVDNJWDJNZEtvSUhHd0ZreDZTTU9yOTVaeDNERHZ1MUV2M29iUWpJbE5KU0NnSXVFLVZfRnpuVzVONzcyYlpiTEVfTkpmZ3NJaWVaN3E0dTNVbkh3M3ln?oc=5",
+     "source": "Equitypandit"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "BHEL",
+   "close": 454.0,
+   "stop": 430.39,
+   "target": 489.41,
+   "score": 58,
+   "parts": [
+    100,
+    56,
+    25,
+    50
+   ],
+   "pattern": "Near 20-day high",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 61, volume 1.0x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Bharat Heavy Electricals Limited (BHEL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RNXk2WlJoWUtFb3R6XzVsZ1JSM04xeDY1LXlsbXlfQURyTFhRR2w4WEM0UTA4Q29FMS1mMmpvelJUMVctazFLY3BPWTk2OXlrN2ptUFF3?oc=5",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "BHEL Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0za0MzVnVBR2hMMjN6Sjl3R29oQlY4eVhrbUNqRTkyZmkyTDJhRnNqUjRNWXV1cTdhX1NvVkZHSUo1ZWwtd3BWXzA2TlpPa0N1elBtUU5pbkUwcU5MMzhkang2LVVKZw?oc=5",
+     "source": "Equitypandit"
+    },
+    {
+     "title": "BHEL Completes Vande Bharat Sleeper Propulsion System Testing - Sarkaritel.com",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWw4dUZ2QTBGOVU0dzhEUG9wbHBWa2pNeGhnY0E5ZDZMYzg5U2c1ME4wZVFMUnRCTTFtTS1DWkpULVVIYkU0YW1KTXJFMXdsdjJ0bFFEdzl6MXhVOVI1TVJwU3JrakREbFRrdVhubzliWnEtZHlxTTdiR094eWl4U3o4MVd6dw?oc=5",
+     "source": "Sarkaritel.com"
     }
    ],
    "flags": []
@@ -347,96 +355,96 @@
  "etf": [
   {
    "symbol": "NIFTYBEES",
-   "close": 288.94,
-   "stop": 287.1,
-   "target": 298.65,
-   "score": 77,
+   "close": 287.34,
+   "stop": 285.79,
+   "target": 296.61,
+   "score": 74,
    "parts": [
     100,
-    57,
+    45,
     100,
     50
    ],
    "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 47.",
-   "verified": true
-  },
-  {
-   "symbol": "PSUBNKBEES",
-   "close": 102.94,
-   "stop": 100.0,
-   "target": 111.66,
-   "score": 66,
-   "parts": [
-    100,
-    14,
-    98,
-    50
-   ],
-   "pattern": "Uptrend, above both averages",
-   "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 46.",
-   "verified": true
-  },
-  {
-   "symbol": "JUNIORBEES",
-   "close": 774.22,
-   "stop": 768.2,
-   "target": 807.84,
-   "score": 65,
-   "parts": [
-    100,
-    11,
-    100,
-    50
-   ],
-   "pattern": "Uptrend, above both averages",
-   "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 40.",
+   "why": "Uptrend, above both averages, RSI 44.",
    "verified": true
   },
   {
    "symbol": "BANKBEES",
-   "close": 655.55,
+   "close": 649.24,
    "stop": 640.72,
-   "target": 683.73,
-   "score": 57,
+   "target": 677.92,
+   "score": 68,
    "parts": [
     100,
-    33,
-    45,
+    22,
+    100,
     50
    ],
    "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 55.",
+   "why": "Uptrend, above both averages, RSI 50.",
    "verified": true
   },
   {
-   "symbol": "ITBEES",
-   "close": 35.36,
-   "stop": 34.89,
-   "target": 38.18,
+   "symbol": "PSUBNKBEES",
+   "close": 101.31,
+   "stop": 99.88,
+   "target": 109.89,
+   "score": 64,
+   "parts": [
+    100,
+    5,
+    100,
+    50
+   ],
+   "pattern": "Uptrend, above both averages",
+   "timeframe": "1-3 months",
+   "why": "Uptrend, above both averages, RSI 42.",
+   "verified": true
+  },
+  {
+   "symbol": "JUNIORBEES",
+   "close": 772.31,
+   "stop": 766.77,
+   "target": 805.56,
    "score": 53,
    "parts": [
     60,
-    3,
+    2,
     100,
     50
    ],
    "pattern": "Pullback inside a long-term uptrend",
    "timeframe": "1-3 months",
-   "why": "Pullback inside a long-term uptrend, RSI 41.",
+   "why": "Pullback inside a long-term uptrend, RSI 38.",
+   "verified": true
+  },
+  {
+   "symbol": "ITBEES",
+   "close": 35.13,
+   "stop": 34.47,
+   "target": 38.02,
+   "score": 52,
+   "parts": [
+    60,
+    0,
+    100,
+    50
+   ],
+   "pattern": "Pullback inside a long-term uptrend",
+   "timeframe": "1-3 months",
+   "why": "Pullback inside a long-term uptrend, RSI 40.",
    "verified": true
   }
  ],
  "long": [
   {
    "symbol": "ETERNAL",
-   "close": 412.15,
-   "stop": 337.96,
-   "target": 535.79,
+   "close": 412.35,
+   "stop": 338.13,
+   "target": 536.06,
    "score": 76,
    "parts": [
     100,
@@ -446,14 +454,14 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 61% in 6 months, above its 200-day average, worst fall 11%, volatility 29%. Fundamentals not checked.",
+   "why": "Up 62% in 6 months, above its 200-day average, worst fall 11%, volatility 29%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "LAURUSLABS",
-   "close": 2840.0,
-   "stop": 2328.8,
-   "target": 3692.0,
+   "close": 2871.7,
+   "stop": 2354.79,
+   "target": 3733.21,
    "score": 75,
    "parts": [
     100,
@@ -463,14 +471,14 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 95% in 6 months, above its 200-day average, worst fall 10%, volatility 37%. Fundamentals not checked.",
+   "why": "Up 98% in 6 months, above its 200-day average, worst fall 10%, volatility 36%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "COFORGE",
-   "close": 2222.0,
-   "stop": 1822.04,
-   "target": 2888.6,
+   "close": 2248.0,
+   "stop": 1843.36,
+   "target": 2922.4,
    "score": 73,
    "parts": [
     100,
@@ -480,133 +488,132 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 48% in 6 months, above its 200-day average, worst fall 15%, volatility 37%. Fundamentals not checked.",
-   "verified": true
-  },
-  {
-   "symbol": "HAL",
-   "close": 5645.0,
-   "stop": 4628.9,
-   "target": 7338.5,
-   "score": 70,
-   "parts": [
-    100,
-    72,
-    57,
-    50
-   ],
-   "pattern": "Steady uptrend, shallow pullbacks",
-   "timeframe": "1-3 years",
-   "why": "Up 29% in 6 months, above its 200-day average, worst fall 13%, volatility 24%. Fundamentals not checked.",
+   "why": "Up 51% in 6 months, above its 200-day average, worst fall 15%, volatility 37%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "KOTAKBANK",
-   "close": 516.75,
-   "stop": 423.73,
-   "target": 671.77,
+   "close": 516.0,
+   "stop": 423.12,
+   "target": 670.8,
    "score": 70,
    "parts": [
     100,
-    65,
+    66,
     64,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 27% in 6 months, above its 200-day average, worst fall 10%, volatility 23%. Fundamentals not checked.",
+   "why": "Up 26% in 6 months, above its 200-day average, worst fall 10%, volatility 23%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "PAYTM",
-   "close": 1610.9,
-   "stop": 1371.67,
-   "target": 2094.17,
-   "score": 70,
+   "close": 1624.8,
+   "stop": 1374.48,
+   "target": 2112.24,
+   "score": 69,
    "parts": [
     100,
-    98,
-    33,
+    92,
+    34,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 48% in 6 months, above its 200-day average, worst fall 17%, volatility 42%. Fundamentals not checked.",
+   "why": "Up 44% in 6 months, above its 200-day average, worst fall 17%, volatility 42%. Fundamentals not checked.",
+   "verified": true
+  },
+  {
+   "symbol": "HAL",
+   "close": 5452.0,
+   "stop": 4502.42,
+   "target": 7087.6,
+   "score": 68,
+   "parts": [
+    100,
+    67,
+    57,
+    50
+   ],
+   "pattern": "Steady uptrend, shallow pullbacks",
+   "timeframe": "1-3 years",
+   "why": "Up 25% in 6 months, above its 200-day average, worst fall 13%, volatility 25%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "PNB",
-   "close": 144.4,
-   "stop": 118.41,
-   "target": 184.33,
+   "close": 142.15,
+   "stop": 116.56,
+   "target": 184.55,
    "score": 67,
    "parts": [
     100,
-    66,
+    65,
     53,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 34% in 6 months, above its 200-day average, worst fall 13%, volatility 28%. Fundamentals not checked.",
+   "why": "Up 32% in 6 months, above its 200-day average, worst fall 13%, volatility 28%. Fundamentals not checked.",
    "verified": true
   },
   {
-   "symbol": "ICICIBANK",
-   "close": 1646.0,
-   "stop": 1354.07,
-   "target": 2101.39,
-   "score": 65,
+   "symbol": "GROWW",
+   "close": 245.31,
+   "stop": 201.15,
+   "target": 318.9,
+   "score": 66,
    "parts": [
     100,
-    48,
-    61,
+    74,
+    40,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 20% in 6 months, above its 200-day average, worst fall 12%, volatility 22%. Fundamentals not checked.",
+   "why": "Up 23% in 6 months, above its 200-day average, worst fall 19%, volatility 34%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "MCX",
-   "close": 3827.8,
-   "stop": 3138.8,
-   "target": 4976.14,
-   "score": 65,
+   "close": 3869.0,
+   "stop": 3172.58,
+   "target": 5029.7,
+   "score": 66,
    "parts": [
     100,
-    83,
+    90,
     26,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 35% in 6 months, above its 200-day average, worst fall 24%, volatility 39%. Fundamentals not checked.",
+   "why": "Up 37% in 6 months, above its 200-day average, worst fall 24%, volatility 39%. Fundamentals not checked.",
    "verified": true
   },
   {
-   "symbol": "BHEL",
-   "close": 453.4,
-   "stop": 380.01,
-   "target": 589.42,
-   "score": 64,
+   "symbol": "ICICIBANK",
+   "close": 1642.1,
+   "stop": 1355.45,
+   "target": 2134.73,
+   "score": 65,
    "parts": [
     100,
-    66,
-    42,
+    49,
+    61,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 13% in 6 months, above its 200-day average, worst fall 16%, volatility 35%. Fundamentals not checked.",
+   "why": "Up 18% in 6 months, above its 200-day average, worst fall 12%, volatility 22%. Fundamentals not checked.",
    "verified": true
   }
  ],
  "notes": [
-  "Checked against BSE: 23 match, 2 not tagged, 0 removed.",
+  "Checked against BSE: 24 match, 1 not tagged, 0 removed.",
   "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart",
-  "Kept without tag: MAXHEALTH on 22 Dec: NSE 1130.00 vs BSE 1116.00, 1.2% apart",
   "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
  ]
 }

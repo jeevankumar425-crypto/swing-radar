@@ -1,11 +1,10 @@
 {
  "ok": true,
- "time": "2026-12-29T05:46+05:30",
- "asof": "2026-12-28",
+ "time": "2026-12-30T02:05+05:30",
+ "asof": "2026-12-29",
  "notes": [
-  "Checked against BSE: 23 match, 2 not tagged, 0 removed.",
+  "Checked against BSE: 24 match, 1 not tagged, 0 removed.",
   "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart",
-  "Kept without tag: MAXHEALTH on 22 Dec: NSE 1130.00 vs BSE 1116.00, 1.2% apart",
   "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
  ],
  "error": null

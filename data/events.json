@@ -1,5 +1,47 @@
 [
  {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "New pick",
+  "m": "PNB entered your swing picks (score 67, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "New pick",
+  "m": "SBIN entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "New pick",
+  "m": "CUPID entered your swing picks (score 62, Pullback to 50-day average)."
+ },
+ {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "New pick",
+  "m": "BHEL entered your swing picks (score 58, Near 20-day high)."
+ },
+ {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "Data check",
+  "m": "Checked against BSE: 24 match, 1 not tagged, 0 removed."
+ },
+ {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "Data check",
+  "m": "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart"
+ },
+ {
+  "t": "2026-12-30T02:05+05:30",
+  "d": "2026-12-29",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-29T04:38+05:30",
   "d": "2026-12-28",
   "k": "New pick",
@@ -196,47 +238,5 @@
   "d": "2026-12-22",
   "k": "News",
   "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-22T02:54+05:30",
-  "d": "2026-12-21",
-  "k": "New pick",
-  "m": "CHOLAFIN entered your swing picks (score 66, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-22T02:54+05:30",
-  "d": "2026-12-21",
-  "k": "New pick",
-  "m": "SBIN entered your swing picks (score 64, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-22T02:54+05:30",
-  "d": "2026-12-21",
-  "k": "New pick",
-  "m": "JSWSTEEL entered your swing picks (score 63, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-22T02:54+05:30",
-  "d": "2026-12-21",
-  "k": "New pick",
-  "m": "EICHERMOT entered your swing picks (score 59, Near 20-day high)."
- },
- {
-  "t": "2026-12-22T02:54+05:30",
-  "d": "2026-12-21",
-  "k": "Data check",
-  "m": "Checked against BSE: 25 match, 0 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-22T02:54+05:30",
-  "d": "2026-12-21",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-18T23:27+05:30",
-  "d": "2026-12-18",
-  "k": "New pick",
-  "m": "TITAN entered your swing picks (score 67, Pullback to 50-day average)."
  }
 ]
