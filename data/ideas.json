@@ -1,137 +1,137 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "swing": [
   {
-   "symbol": "KOTAKBANK",
-   "close": 506.3,
-   "stop": 500.93,
-   "target": 538.55,
-   "score": 78,
+   "symbol": "LT",
+   "close": 4200.0,
+   "stop": 4136.0,
+   "target": 4424.83,
+   "score": 72,
    "parts": [
     100,
-    60,
-    100,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 48, volume 1.8x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "Kotak Mahindra Bank elevates Jaideep Hansraj, Paritosh Kashyap as joint MDs - The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbmNZb1ZURGJlTnByMGEtNG5EUDMwREh1RlQ3Y2pxY2UzSDFSaVlMcExzNkdyY0NuX0F2NDlUazZsaXl1c29iOE9veGNlWW9EWmQ4YjN1MEEzMk5IZEg2YnZ3YXRYVDhnZWVocTRHbmNnRlM4b0xHakE3eU1aUG5rcHkwNnF2TWd1NUFneVZkUC0ycXd6VzFsVlZHWGtlS1FOMHFycWdYY05IVW5xVGQtNWg2Q2JoblVjOGpmeUJlbU40bWRLUy1ZY2kyZDBaS3RVOUZNakhrVWhQcTNQbzhDM3NDSXNJcUdNVkV6TVFhOURNdWfSAfgBQVVfeXFMUC1zU253NExPLTFVRC1xMmFEU0I3UWNsNUhaM0tsSFlVYjM2OFhneFZXLTBRU2lwNlN3V0xrd2JWT3EzMEstMkhwclR1c2s4OW9LM3NScTA3d2dqb0JtSHBrOVZXX1F2VFZKbXFVZUFzSDZXcFFOUXZIaEtFSzh0eS1Yak5FQlU3T0I1MUE4XzVVUWhwOE4yczZrR3VmRDhha1NkUC1OYndUR0V1Ty1nYndMbURGRHhVbGwtS0wxQzBDLW43c2U5N2R4V2pxSXlvTmVDdElDbEw5eVJPSUJHRk9QMzYxX2tVMHNna1hra3FiT2RQTjd5Q1g?oc=5",
-     "source": "The Economic Times"
-    },
-    {
-     "title": "Kotak Mahindra Bank appoints Jaideep Hansraj, Paritosh Kashyap as joint Managing Directors - bfsi.economictimes.indiatimes.com",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOHZ4aHctOHJpajktQ3A1Ymo2Ymw5bWluV1Z5Ql9uTGhmTjJZU2NGQ3g4WFphbldMVHVEWUExRGJSWDJ3aDVEeXpwVkRMX3VlbkhUZDF5cEFQMWR4a1o5anBjbUczSTdnX1k3RTB2MTZ3RjVVM1N0RlR5U1hORXhFTU40VHhFam9ZWDlPa3hLZTR1aTB2WEJ5M3BhZWthenJyQVBMNXVKNzN2RjRkSWwySGlIRXM4VkVXa1dIaURqLWxTVGliMVpNd2RiT1pvdDZVNkdmaktsckhDaFluMGI3YUh0NE_SAeoBQVVfeXFMTUdWWEZyZURrZHlQZXdTcVVvYkRWSTJoSzhOTGpYaGFIelUyZHFuV256U2IxODYzQ013OXMyZ2RWY2cxbi1ZX2ZYT05ZdE1tUnNvaV9LVGFwbHpDOE9zSjVScVdKNmxnRnVtSnJDeElENG5aTS1tQzhBNHBseF9pUWFCT0MwVS1hXzNQaVdXVEFHTXJKSnQzaC1VSy1Jcy05ekpYRUkyODVOdmctRjNFd282andIMmQwTjdYYnhIeXJZMk5oTDl4WnRlWHA4RVZvSkkwNDRxNWM5OFRHckhzdmtVUllTZXU1Zmx3?oc=5",
-     "source": "bfsi.economictimes.indiatimes.com"
-    },
-    {
-     "title": "Kotak Mahindra Bank approves appointment of Paritosh Kashyap and Jaideep Hansraj Joint MD - BusinessLine",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZWo1UWNvcTNVc2xGUDlSWTRreWZMY19mUmlRckFySXpfS3p6bWQ0ZVpsTzI4cjExLVVzZE9YandQSGstQVI3QmE5TEhHQVp0UFVzZFRDdm5iNWotZjNQRklQVTBpd1BwajNqV3hiWlNwNnZQVlNIWms5djZ5bXQwVTNTSnd3Zzg0VEE5ZzcxeUlSRlhtM1RrYmNLdUNFUHA2ajNBNU9Wa3R0Yjg4b0JYTkowbzdOOXlKUXNkbXNVNE9iTnhsNDZGSFpDTTRxYkVJM2JxVklWSUlUVzJwQkVGYWNpclBCRUNrWnQ2T1JxWU9scldhVzcw0gH-AUFVX3lxTE1vR3Y2WU0xdGVDdnVRSkFHQmNkR04zTnBBNEhvaTc5T01KTWdQZ1FBTi1iczZaaHVZcUFJZjluRFR6dmItX0VZeDU1ckRzQXA4bmIzYVVGTXlSREFCZnNlQ05fTHNYc2YteU1xZS1RSjVDMkdDVFVuWmdXXzVBeVNwazlRZk0zRVRZMGI5VFEtcHNNQ3ZUMFFhREtoZWdQdzI1Zll4N1JyNU9Eemo3TmdsR3FtQWtELXhoOHhmdEd2OV9WbXBXb1J5ZFNLNG9Md3VXbVhiRWQ5QXM1VTNnNlVDdDJjbFRMRjFOeXduQXhEejVIb3VydXlhS1BsOTJ3?oc=5",
-     "source": "BusinessLine"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "HDFCAMC",
-   "close": 2639.0,
-   "stop": 2600.5,
-   "target": 2834.69,
-   "score": 77,
-   "parts": [
-    100,
-    46,
+    28,
     100,
     62
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 49, volume 1.4x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 52, volume 0.5x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "HDFC AMC Q2FY27 results: Net profit up 4% YoY to \u20b97,499 million - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWkwUkpMdElvZUh2Nk9NazhpSUlLcnJkOFRNMlhsZXFkZ010dm95eEpmV2NtcUVNQWhiRm5pVnhGY3lNTHgxS0Z6UXRucmkxY1NZR0l0T0RDa2E4cGtFVGo2VmpTNHlyTVRKei1pRlk0RVFwNzBwRTJvcWpVWjlQa2p2MUpSQTEzZklIQ25YaVBBMVQ0eW1yQWtQZ1JENG5xcHRsT2JzcjJUQzIt?oc=5",
-     "source": "scanx.trade"
+     "title": "Larsen & Toubro to Fully Own Power Equipment Joint Ventures - Construction World",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWt5Sk1Bc0QtWklMWUZ4Uzh4UGxQeU1rbS1FeDlVVFd3LVRpcko2b2ZfbVpQazRWWUp1WXJqTjRjUUJOR0lJSFYtRW03VnY3a1A0aVV3ZnVYVTZIdkVUSlpYMVc5cDRudWFLbVRWNkdnSWFUTGlpQzlzbjFVZGpkU01lcTdzN3c3bTJETmEyNkJ2RFREeTlvUUp2dlZ3cG5FWGNxejFFOTZ3dEc4MEloaHVNUnk2WGszcXY2Umw5eGtXLTdKcGc?oc=5",
+     "source": "Construction World"
     },
     {
-     "title": "\u2018Indian SIP investors are compounding the Snowball way\u2019: HDFC AMC chief on Buffett's wealth mantra - Business Today",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUFhXcXNtNGoxRUUwZG1GVXlMYTNRekpnX3ZKUzdfSTNyV3dnSl85dkozdFVHYXc2WUZDc1luMEc4OElNaVFUREw0VlU2NUJ5TVlLTy1jYlZENjRxMk9Vanc2d3Q5a1ZLMGJwOW10R21wSlF1VmQ0WlBTTjFSdHR3S2hIbjZ3NGtOLXowbFk1MUsyRVBRcDFEcFVCNW5HVWw3dGNLY3YwV1RxdkRaM3VreGVGU29aX0xCOHBwWHpVdTU3TjZNbGx1T1VfRjdzWXIwOWhBZDVBalBXa1JwMnAwcDFFNExCSURmZzdBeTBoXzdMZw?oc=5",
-     "source": "Business Today"
+     "title": "Larsen & Toubro Completes Vyoma Transfers Worth \u20b91,290.71 Crore - Multibagg AI",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1kyZzVfd3QwTUJpNlM4d2FhQ3hWR0Q0eXU2YS10d0tPU0NzWXFqb0NPQXotNEQydzBkRS1LdzhFS3ZQVmdHVUowTmlhVXJtUXkwM240YVFsdEt2b0pJbUxKSE42dk0xdTh0TmI5MzFEeDZmSWltQzhWWXZGMjUtMnpBZmxBc19WS2J1WUtxTQ?oc=5",
+     "source": "Multibagg AI"
     },
     {
-     "title": "HDFC AMC announces change in creation unit size of Silver ETF - Investment Guru India",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWVyejAxS2t0NUFPMzdpTjRWVDFHOEpjN0dPS00ycHZqcnJlZUFwMTJQVlhUMjlFZmtHZVZhT0xDRzl0bnhCWW1CTjdOVk1KcXRYQnFtVEEyeWZQd0FsWlpyOUQ0ek5UVWxpZV9lY3k1X3pLQm1sLVBoeG44OHZrdlBSa1pGYUZudUJkNF9lTTU2bFJXYlNUS1UxNkNUVlBRTWFWMFlvSkxvdnNKNE1scVhQbnI?oc=5",
-     "source": "Investment Guru India"
+     "title": "Larsen & Toubro rises Monday, underperforms market - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcFBxTjhjM1hobHNmNXBCZ0puUFB4cjJnRm4yQjkyMnNrSWlNRVRkcnVBZHpsZUJkaGJqVnluSkFFaGlvTmZzMmNyUVNLUUlmUGFsc1czQlZkeTBIZmtOcUdkSWlzMTVNSEU0czlSWUZwTzN5TldyVW91cDUwYUllQjFPcE1rQ0tXQU9KM1RKWEFKakc4Q0N6b0VmYUZvTVNlcWZTVm1n?oc=5",
+     "source": "MarketWatch"
     }
    ],
    "flags": []
   },
   {
-   "symbol": "BSE",
-   "close": 3966.0,
-   "stop": 3897.09,
-   "target": 4379.44,
-   "score": 75,
+   "symbol": "INDIGO",
+   "close": 5385.0,
+   "stop": 5257.0,
+   "target": 5801.14,
+   "score": 68,
    "parts": [
     100,
-    49,
+    9,
+    100,
+    62
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 44, volume 0.5x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Rakesh Gangwal confirms no encumbrance on InterGlobe Aviation shares - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN1V0cVdPLXZ0V2pzRnhMREVlNFFFaFdKZWdMSktuVm43N08yaHEwS0RsaERLWW5jRDhIRTI3SHlmWEpqNmd6Tkg0ZTlQaDQxaWpBaVJDZmFuSGoxZEtqbmNvOEpiSU5vRzk2NW5hUlJtc285RU9DUUdEblZhV3h5cVZhbEtWTzlLZjZMVnp2R1EzckRaR0NiX1lobktJRzNFV0p1TE9EU2h0STBFU0JUaFJUVFd5X094eE84bVlYWWozNEU?oc=5",
+     "source": "scanx.trade"
+    },
+    {
+     "title": "Stock Picks Today: IndiGo, IIFL Finance, Jubilant Ingrevia, Nuvama Wealth And More On Brokerages' Radar - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb2o2bU55SUdLR3NqMUo0MmF3NDdFOGdwWDh3ZElsTVdmNXpFMG5uSlNHOVJmcUZMZGZqbDk2YU5uNTk1NWVDSENSdjZIczRmTGg2WE5vMTE5LW92cE5XbkxNNG5kVWlKMFNfREtqS0hJNElJaEpkUDVUOF9TV1VRUGNpaFlCTHFhaXhzNHM5Wm1rOHBfUjd1SmlEYk9HM0ZxdXVJSzVCREtFN1dZRkFrcnFReFRZdm53bk1YODRFTklKVmZzUnUxeERqLUFfT3FPeGZaQUQ1TmU2VFRqMEVGSmE2Z2QweFUwQUpOY3JPcWkxRmxwUEhtTG9QQ1JjcGtfY1FJZTlvRdIBjwJBVV95cUxObFRBTWd1MW1FMWVsNWRJYjhFM0xHSVpzTnhpazhONHl6cXNBZDB2MExfOXE4STRjU21hS2xwRG4zM0F1cFFITTBqT0F5ZldlZGU4V0VrQTF5d1JFZzRFVjJ6YVUyakNGQ2MzOHc5aGdsY1JWZFNfalVXcEEtdjZOVld0Mmthemp3ZmQ2b2hpd0t4eUFxVFd4dUdqSmFQdVE1WTA4cXRtQXYwNTBidXpzZTg5YnBDOEVjMGd0Y2p2RnU1OVQ4alg5ZXJVLWx2c3NUZ1V1S1FJQm5YOElQYThsWmMwZEQyZms4QUFzMm5VQjdLY3FhUWNUWmc4SndDb3ZmYk9WMUZQc0tYSWNyaWI4?oc=5",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "InterGlobe Aviation (NSEI:INDIGO) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlp5OWctbUh3YjRUTVR2R3I5ZG5tb1NBdG1BNzkyZTB2Vy1JT2kzbWlnMzh6SzI4VGhHVGRKYmNtLUx6WDRSS0d2aTdLMFFHNFFOa0I4OEtfNDB5YUZUWGRsOUdLREFXb1VjTEkzNXNwcXVxRFVSVFFGUzRWcm1XVl95TlhCLVVoc3MtaXlMUFdoVjlrVXc?oc=5",
+     "source": "Simply Wall St"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "symbol": "ITC",
+   "close": 296.3,
+   "stop": 292.2,
+   "target": 314.87,
+   "score": 67,
+   "parts": [
+    100,
+    19,
     100,
     50
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 45, volume 1.7x its 20-day average.",
-   "verified": null,
+   "why": "Above 50 and 200-day averages, RSI 48, volume 0.5x its 20-day average.",
+   "verified": true,
    "headlines": [
     {
-     "title": "NSE, BSE to conduct Diwali Muhurat trading on Nov 8 - DD News",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFBkVUFGczJZenRQa0xRN0VYUzhaakgxR0hNdW5ESm9YTDZXRUVaTENhdHlXZjNQZkR3ZmliNlc0VFhiNGJWX1ZRYjhnejQ4dERGTUFaTTNmdjRVSUdmZnoxQjFRSW42S2Rqa1M2VUNWUjFrUmRoaXAwYnRDOTgtUWFn?oc=5",
-     "source": "DD News"
+     "title": "Twitter India to get unutilised ITC refunds for providing marketing support to Singapore entity, rules GSTAT - BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRXVRWk5fSHNpVDJQZG5zMXVIMy1nU1MwWG9MTXlIUXZLdFZkS3Q2RFhvWS11T3IyRnJmMmhjUG1RdDF4dlZOc2Q4Q3RaalFUWGQ5MlNJNFdNM0Q1c2E5NDFNbW9kWEI0aXRDenVUd0xnSlpRV1dTTWlsdFJCQ1lMbVdpZjRydTVvOTRfM3d3YUVDZlhYa2JqcElxb3c3WGd1VmhUdHRWLUlVbVhMTW9UTUw5aVgxcHpJTThBTjJkMjI3WTBQUzM4cGtXY3kyWkF2NUFMLUFVSGQwbTVQQ1F4Ukh5YllmUDNqVDBBSzNOLTU4ZFMxTlFVc3FiUktIdERWakHSAYgCQVVfeXFMTi1qZlRnN2NNbE5vU1JXdnhGWDNHcFQyeGRmcDFrUGdHT1Z4VHVYcHRHRHM3OHJFTDRVMlJIWTFMa1hZWS1DWjlkMkdwcEc1MmRzbW9UeXpEUFFwdGRDeTFWcE1CNFpxNFJSUEp3Y0pkMl9zSHh1bmZoUF8yeXVSZDNxUmQxb1ZsSDNNNnFKaUpUWFlkSnJNVEtWYkRRUnJCRUwtbHdIQjk0MWlhdXkwanVITV9yZUQyUXBQNlI2OUNxd2M5MmZzVFE2em5oLUlCeUotSlFKYnRUaGFDcVU4TTczbVVpUDdsVjJnYVVUS3dielZpY0tfZjJSSFlOaURQMzYzdVFRaFp2?oc=5",
+     "source": "BusinessLine"
     },
     {
-     "title": "NDR InvIT Trust Shares List at 3% Discount on BSE After \u20b9750 Crore IPO Gets 1.29 Times Subscription - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQekk1Sl9HWkdvZVRjOGFWTVRxaHZRS0QyYldHbld6ZkRIcldtVGFuU0V2RTFycUg3QkNoSDBtQV9UY3I5TGNLQU1nYnpiZWNCTVZmMV8wOFpabm8wQWpFVmlIYndvb245bl9OWkhieHp0MnJMVkQzUUd1TnJmS19Ec2h6TjZLVVl6OEJMc2NMVEZhY05Na255M3BvNXhUSVRMZGJnTU9MUFEtT2paU3dtdzJ6NDRuSW5sclZabk13SnMxMVlzY1NVYlJEVEVDVDZ1dGsyY0ZYal8?oc=5",
-     "source": "Kotak Neo"
+     "title": "ITC Hotels closes trading window from October 1 ahead of Q2FY27 results - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVZBb2t3dVpKeUx5NE8yYXdFVkEyemxvU0F0RmQ5bDNRS25hLVRpMXhZZWFPdV82R0NSWWRZa2U3YlRPbTY4Qm1HcEdFaHg1M2I4dzJxdzJja1NmMlBza3pRVlFmNUh1QlBvZFA5SVRfX0NRM3RaaEFyZ25tWjFEUWFUTXBnYnNfQkp3d19GUHZHXzdJQ2RUWVE1TTlKZVByT1lLeXNTNkphQ1VZYXgydDlycFdoblVaMGE2Xw?oc=5",
+     "source": "scanx.trade"
     },
     {
-     "title": "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally? - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeXJDUnlta0xMV3FtM2ZidFpkc1NveEctMnZMekRSaDVOdUg5NkxzaWRfSkxVRnhxXzlrcWxSblJRMy1jZUttam13b3l3d3RZdTVyQ2ZnS2hlaTJPUmFDVEg0cWxxSEFZd0F5QWVFVDJtUDlVVldnNnZORFM2a09XVTBrOHJkWUtNbzZGR200OVo0TVd5UTJ3R2xYWEJvZUE1RGU3M01Za1I4TjQ2MGpXSjdxMXlpUl9IV3B3MTRjVVFqaUg2MWUwUHB6Mk1rX25JQVNBNDBtd19MVUEwN2dOcTVWOGZNckRyZXdKR1FqeXBTVkxENEFKdEtsWXFia0wtbFNnLUNQRGdUVTE3dE9MUtIBlgJBVV95cUxQWVpONlFOWkowV09nQkhkdUYtTUhKTU1pSThqUkk5dWlvLVh0S3lGdFV4Mmg2LXBqSklkcXZfWFZlU1N6blhabmVJOGJJZlVGdWdYSXNUTVVjLTEzd21UQ0owdUtyc1d5akNZOGNLalJHSjd3SUs3UXRrc3hVdS1PQUhkemROc1pfc0Y3Q3lKMzNfWVR3Y2VyWnBrUEJZeFRLV2k4eWx2OFdqMHBDT2o3VU51NkdKY1ZvNjNXWHBnVERvUURQVW5heWFaazFsTGFVTDJZcVloY2hWNUxhZnNuX0FwY3lwVzRuV0M0T0gxakprb3pSbllyU0xza1NlbllraWtSSGJocnMtVDluRnk1WmhpWThuUQ?oc=5",
-     "source": "Livemint"
+     "title": "GST officers' panel on genuine buyers' ITC claims to submit report in Jan: FM - ETLegalWorld",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRElQUV9jeURIb1ZQTFJLajF6eHNOLWJlUXBWX0xxNGpUVWF1SGNIT1VqSUNwR3ZtWUJjcG9rUy0tcjhOV3pkU3dOMXFWaE1MQVJNNGlUdmV0Zno3OUd5RWREaVFGWGFmSHdFVjBiT2hTT05pT3gyWlJmTVRRNlhWaXNBRENFOXRyc1V5SW5yVzJWZ3BvUi03Nl93ckdDZlUycmZKQVJ0THFjZU82T0F6cHlSVlZUTkhTNXBWclAzQ3ZZeDlKZkg0bk5ZNEJUZGxiWWJEREVaUWY2UWvSAeABQVVfeXFMUEViQ3EyNm5KbEN1OHQ3dHBOS3ltSkNpWHh5c2pfU1hjT0c5eGQ5aUl1T3BEOE8wVTItTFc1R2pOWjlCTllZVEctZ3RoNEdzVVVpMDFEM1h5Q2xzVXRwdVlFU2RxNmN4ZHVybTN4bThnQUJjalpxcFN1UG1rbTlGNGxvdG9hdExLMWdfd1BVOEx0YVhpa3lpZnQ3VTlDLTNQYTV2YlVObVc1NHJBdXk5T2RKdzFHQzhNakxiQ1MtdU5yYUt3TkV4S1dNOWtoT2pfS0daY0tpSDhMZjFib0xMNl8?oc=5",
+     "source": "ETLegalWorld"
     }
    ],
    "flags": []
   },
   {
    "symbol": "EICHERMOT",
-   "close": 8362.5,
-   "stop": 8261.5,
-   "target": 8806.82,
-   "score": 74,
+   "close": 8485.5,
+   "stop": 8247.0,
+   "target": 8971.61,
+   "score": 66,
    "parts": [
     100,
-    45,
-    100,
+    61,
+    52,
     50
    ],
    "pattern": "Near 20-day high",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 59, volume 0.8x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 64, volume 1.2x its 20-day average.",
    "verified": true,
    "headlines": [
+    {
+     "title": "EICHERMOT Share Price Today - Eicher Motors on NSE/BSE - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhSWhtZGlqcEFienFqeDRkbmtMbjJqb29JM3c3RjRxV1FrakR3VE5ucVdVM2dWX2JsVFFUX2E4aFpZZzRzLW53WGVNNkNyTGJCMVIyWjBtTy0?oc=5",
+     "source": "scanx.trade"
+    },
     {
      "title": "Eicher Motors Invests Rs 43 Crore In Bounce Infinity - CarAndBike",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOS1CRmNaMnJrRHNncnNjVTJnNUZxTWRTanBxazBCWHlfMVFIT053YnFjOFBLeWZxT3N4OGhLZ203Nlk1SDYzOXlXNU1jS0xrX1dxU1hfVzhPNUpuWGQzTzNXQTFYT2xwWHlCVmtZZnpBam9LQWNnRzdUZkpITGsxTjR0bkJaZWUzZXZSUlFqR0dSa29tNy130gGfAUFVX3lxTE9GbGV2S2xnMjQ5ZUgzVEttZndKSEFnZVJ1cDRDZEVibUFQV2JsWUpIc1VCS3QxdnFnVlVGbU94X08wa0V4WlcwTC00SVZTcUFENF9HSlNTRmFYOXhKNGFhb0hMNlgybEltMzltVUZheGFyOEF4Skl5MGZ0N3VpR2JFQUN5SUhuMmdYalJmRmlReEtyU1V2YVlqMFlwcDZTbw?oc=5",
      "source": "CarAndBike"
-    },
-    {
-     "title": "Eicher Motors invests Rs 43 crore in Bounce Infinity - Autocar India",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOejZObGk3emN4UmM1b2R1ZG1RRnVoWVpPdS1XOXQ0MzlzUE5TQTgxcER0SWlIU3VPYzluckFtR25ZeE5kNDZGUFZYX1ZmTTlWZlBRb3pBYVhTMkljY1FfS1N4TUNzR3JYcGVCNEFpYUdUREwwS3FJc0hlWkxiOUZKbG1FOEZESjVhbWdvUGNLZTFuQzFFQTVjRzMyVGliZ2vSAaQBQVVfeXFMTXN2TXBHdHMtTGVPVGVXMGRPeGNwMlFWOEgxU3QxRFJyNEZlMlBZNmpMXzVsT2FvUkhXYy1ueWJPeS1BYVFNNHJnTmFiWUxxd2xycUcwMUtSYnBqRy03VThjdjlaZHN3amJYUExYV2RLNnFSamdENEd5bE42aGZVRk9oYWhOVDdnS0RpVmVObWN2V2NSMXlURU5UT0NaLS1YVndVTEM?oc=5",
-     "source": "Autocar India"
     },
     {
      "title": "Bounce Raises $27 Million, Eicher Motors Joins Funding Round - BW Auto World",
@@ -143,312 +143,263 @@
   },
   {
    "symbol": "PERSISTENT",
-   "close": 6139.0,
+   "close": 6136.0,
    "stop": 5982.0,
-   "target": 6658.86,
-   "score": 73,
+   "target": 6647.29,
+   "score": 66,
    "parts": [
     100,
-    67,
+    16,
     100,
-    26
+    50
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 47, volume 2.5x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 47, volume 0.5x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despite Global Tech Rally - Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XOG1iMTFJTk5hUmVKOFd0dkFYR01IRzk4Vnp2RE15X2dlWjkwWVdRSDl1MlF0OElnUHRXcGVHbXgxU1EzaGUyRFdKbkRlOHpsaEFYd2RWXzhwMjg1MzVFWDd6RFJkWndpOTRWMTl5TV95SElYNmpzSw?oc=5",
-     "source": "Kotak Neo"
+     "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYVI5b19RWWxDRmxpdWpoVUVtTEJiOUtWZk9IV3BZTlRBQ1MyVURCSThaQ2hnZFhJTVJpeGR1b2hUOEU2UHgzcllGVzBCdkhXMExBOHJ5OUx2ZEpzSldCdk1MWjBOVGlIZ1k5cXR5anhqRk1ONVh4U1JnTVVSSV81VGxMeWw2ak9Nd3NyZXhmVm44WmhLVUpyUmpHQUJwbVNMOUlrVXItbVJvSFNPalhDelZmanB2dXREeklLN29sQ2thenBGdDZ3dnlCZ25xQ2lFZ1VVQkFfbHpGUkFoRkRPRXo3SC1pRjVjc1B6dUREM0pKbGJUa3dFMnI4ZWNUOEZmcnJ3cldSVVlHazDSAZACQVVfeXFMUEVDZWx4RnJEdmFYcXhqbWYwRzRTN0NwdXM2dkhqcmIxV0ZHYnRfd0hISkFtX0tuNnBUWlhscVBQLVhpUG1LMWJsQzB2V0dnVFZlZGZxeUVpQ2NZSE5zNXBWZHRkSk5sMUhNYnVucm5hb1JZMDlLNExuMVMtRk5WNEloWi11N0JHSVZsanpmQ20zRng3WkgtUG1IOW5RMEFHZUd3NXZJOUEzUkY0LTNtT29hQjNXbFVUcDVRUm8wcDB1OHRUbFVqV2JYWFcwWG1ENDFJYTF0UGxtRzVyc0dyT1A5OGM5YzRKTlE1bF9Ob0lKZTZlcU42OGQtVG15cVBUUXllcGtfZTA5X0dHNzV6aXg?oc=5",
+     "source": "Livemint"
     },
     {
-     "title": "PERSISTENT Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03ZTZTYkRWMmhCbHAtaXluVDNJWDJNZEtvSUhHd0ZreDZTTU9yOTVaeDNERHZ1MUV2M29iUWpJbE5KU0NnSXVFLVZfRnpuVzVONzcyYlpiTEVfTkpmZ3NJaWVaN3E0dTNVbkh3M3ln?oc=5",
-     "source": "Equitypandit"
-    },
-    {
-     "title": "Persistent Systems reiterates Q1FY27 growth and Nagarro deal status - scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTd6VFhkT3I0WXAwWTVJSUhfMWx4SVpVeEVJS2tSQnVkV1I4X0FxRW5IQURib0hkVnBHYVNIVV9vbWE5X29WWVduTGg4VUx6cHYxUVlIOWpRWjZ0OGFCX0p0dlBnSmRzSk5SbTJubkVadVNHc3hKU1hNbnpDS2lOampwdGc1WFJLSHRrZGU5MWRlY0cya3VSTmNUQ3JiUjdDaFpibDNLREg1Y3BWLWZjdG9zSm1nOUllOTZNWTBzdklJSmc?oc=5",
+     "title": "Persistent Systems reappoints Avani Davda as Independent Director for second term - scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZW90ZWdsYU43NUtCUEJMZVcyYzNUTUxUdzMyS0N0LUNpNENmV3ZuUV9lbGNObFh3dFR0XzFuRFIzcUk4cHlzUExCeWNERWlnME1mQUVPd29UM1h0eGRYMXJ1UzVkODdERmZPemxJM1g2WWRZYm54Q0tjdjJUMkRfX0RyOWcxSVk1a3RGMjFVRERkUXA4N3BJT0JrdTMwSDVVNEpYMlhjdUFOLTktcWxibGpZZThmQkRGY3JRZWJJWF9mTm9M?oc=5",
      "source": "scanx.trade"
+    },
+    {
+     "title": "Compare with PERSISTENT SYSTEMS - Equitymaster",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVU0Zm9FdXJKN3RFcHVUUFdoanFPc3BfZWVzSFUxeTZHUERUQ2RXSVZnT0tkc1ZxR0tJUkprVllGYW9za0IxXzhxT1A5RGlCd2JxLXVZMDctUmZyMEdlQnBfWGZZanV0cEVyaWR3MkxWRFRSMGJLOVVwRTdadnc1RGpEU19PcUpmNFFnc1pyVGdaVlY0MVBkanQ5c3NreGdnUGFjRTViT2VMekVGd0hB?oc=5",
+     "source": "Equitymaster"
     }
    ],
    "flags": []
   },
   {
-   "symbol": "LT",
-   "close": 4187.5,
-   "stop": 4151.35,
-   "target": 4404.38,
-   "score": 70,
+   "symbol": "SBIN",
+   "close": 1083.0,
+   "stop": 1061.9,
+   "target": 1153.22,
+   "score": 66,
    "parts": [
     100,
-    28,
+    15,
     100,
     50
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 51, volume 0.9x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 47, volume 0.6x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "Larsen & Toubro Ltd \u2013 Share Price, Fundamentals & Ratios - Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40dHkzbjd2R29NZDJxTlE3SnhNeXlxV2Jfcm5yeDNlT001ajhtMThfVUh3OGFpOEZydVJTVl9vWEMyMkEtRm0zblB5VkRfaFdrRW9maHJpTUF5d3A4Q1ExX1Iwbmp4dVg1Ykk4?oc=5",
-     "source": "Multibagg AI"
+     "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+     "source": "Bloomberg.com"
     },
     {
-     "title": "Larsen & Toubro to Acquire Remaining 49% Stakes in Both L&T-MHI Power Joint Ventures for \u20b9661.50 Crore - T&D India",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPekc1NzY3LUlWamRyVVJUMXp5cW1qWE55TGQycW1sVFJPT3ZqRjBhaWFCX3Njb0sxVmtjYWdGdVpTRm84empDNUN2eEFjeUJ1Y2ZRajY4X2ZpMUFrRmRYekFsQng3NjFGNzZDYU5ULWJsTlp2bUVuWFpiQWtVTjhOd2JfcXAxZUh1ZXFQc216UnowTHNKTTNZVE9OUlpkYUVFNVB1NmlUN011VWQ4Z05iWlZ6LWtPMnIxaGtLbk51b09ZYy1VMnVUSlRxNWbSAdIBQVVfeXFMTVl4Ukk0YUZlWGZaekxsRnk1RDZzYnVuaVFwSUFUMnBjQVhvYlBneFpocnRtV3dPS1BKQklQdW9sX2Y1UE9HTll6NDd4QnR4cFpsSThUSzBPYzVCLUcxcXp2TURrMkM0QjNtYWJMTWdHSlV4QTNRaHhuY1ltc2Y2amliUG5mRE1pNXJvQmYxYnN0R0ktd244eTlqdV8wVjE4ZDUxaTIyc0hwcUFrd1duWjB1alU4SkNyVFZGdVpUQVcyRlYzZlZpRG5wNkN4Y2NoM2hB?oc=5",
-     "source": "T&D India"
+     "title": "SBI's midnight meltdown: How a technical glitch kept India's largest bank's customers waiting past 2 AM - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQVNpS2V6cmRCblg5NkpJVEdlUlo1QU9CdXVBWU1zcjZRRXI2TjdoVzYzSkV2UE1KbGNYbnRZUDlsLU00TnFsS1M3dk94MnNpeFRMNVZhQXNFTVY0UDFxN0cwUEVVZEk0Vi1aNGI3NS1vMmtVd25KSkIzUVhPb3NpQ0lUVk5JRDdKZzBzc05VRHRxMVJUT3ZadXlXRjR4YUhISkYxei1BUXBjZUZmelA0YlZTZVpsMlAzVlUyU1JBajVXT2xKUXVscjN4SjRSa1RUM2xCbllCcmJkTm9WSmdMQlJSLXR2eGpEVHJHY2FuNzlfQW9EZGtNM3ZydHZmQTVHR3RGSFFhcENyaDVlT0dFS1NXZF_SAZoCQVVfeXFMUGJ4YWpaUlo1SUx0TU9aM3ktYzlCRExBZUJXbTBjRXR1Q212b2toNlJEd05VdkdGazh4ZDBRWFUzZkVYZmQtbm80N0gyY0FIbHN5MjFUeDEwVXF1djJRdEdrYkVza2M1TW1aajh1c0N3X0J1S2ozLVlCSURBRUJOWm1yZnlPZUpwdk5PU25rRVJpV0g2VHpfVEw0VkFrT1huLVBOeUg0OTBFY2ZRb1NSd0NDdncwWEZ2bEdqLS1aYWU3bE9Ca0kwVjd5TmRLN2plYWJwUTVTN28tWEVHTTRLaUhaTWJxemlZVy1UY2owdlU5Z09TZlNDSlJibTZ2RG94U2FrVVhCRmZ6NXU4X01Bd3dma2JQX3BFOUZB?oc=5",
+     "source": "The Economic Times"
     },
     {
-     "title": "Larsen & Toubro to Fully Own Power Equipment Joint Ventures - Construction World",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWt5Sk1Bc0QtWklMWUZ4Uzh4UGxQeU1rbS1FeDlVVFd3LVRpcko2b2ZfbVpQazRWWUp1WXJqTjRjUUJOR0lJSFYtRW03VnY3a1A0aVV3ZnVYVTZIdkVUSlpYMVc5cDRudWFLbVRWNkdnSWFUTGlpQzlzbjFVZGpkU01lcTdzN3c3bTJETmEyNkJ2RFREeTlvUUp2dlZ3cG5FWGNxejFFOTZ3dEc4MEloaHVNUnk2WGszcXY2Umw5eGtXLTdKcGc?oc=5",
-     "source": "Construction World"
-    }
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "TVSMOTOR",
-   "close": 4349.0,
-   "stop": 4201.7,
-   "target": 4692.97,
-   "score": 69,
-   "parts": [
-    100,
-    73,
-    67,
-    35
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 50, volume 2.3x its 20-day average.",
-   "verified": true,
-   "headlines": [
-    {
-     "title": "TVS Motor names Aniruddha Haldar to head India 2W biz; Gaurav Gupta resigns - ET Auto",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDlFZ1hWa0Y1N0NTRjd1TWZ3LUJ1T2UwU0NZLTVBMHB4b3VIZ0VkcnNhVUNid2RldWtOM28yc3hmZUNmcGhFdHhKWXRZdEM5TFNldzctNGw2akZCZl9QdXJHY05HNFlOUlBOc0NYWWpYcFJpUGRyVzJwbXBsVlhUVFZuQUhUbHB5bGN5dFdCN1JwSXp0R2lMU3p6YWVsalZQSy12YXVmQjZIMEtoVTFaaTIyTV92Z0d0U2xwOGJkZ005UdIBxwFBVV95cUxPMzhQVnFGZ1JHUmgzUW95TExoNm9pWXlESDFuVnVEbHp5cDRiVFN5cHZ5RzU1WkRkRHp3WEw1SUFvQk50MVJzUVlGYWh3ZENaRjhWX2ZsSHR1dTg1bXFXX0UySVhKWkZHSVBGZzNHazdGUHF4NzRMdGlnR0RnQ3Z2QmNZOV9fUzR0dnBtZlVnNmV6djFZUlFod2daTWIzMDNCdG5PbXlqdEhXUkpyTEw2SV9KTlFEUlVVLXE3dTJLNlJJaXVKcTM4?oc=5",
-     "source": "ET Auto"
-    },
-    {
-     "title": "TVSMOTOR Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vWEphNFZzLVpPZ3FFQkZTVEROMWM0allyd3k3NEl1eFdhZnJfN3FLN2ozb0tybEJ1LTc2QkJXZ2xTT3k2elBwWkN5UmJzd3p6eE96OHJBLTJBS0RoVlo0ZDIzekcyU0RMTTZZ?oc=5",
-     "source": "Equitypandit"
-    },
-    {
-     "title": "TVS Motor Company Limited (TVSMOTOR.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfMlZhRVgxTHBmczlVZklrMzlrNnVLNEpJVXdzSGxCVFJOS080NmlWcHVvZWduemxENXd6Zm1SSGZ3Ym9NMnl2ZWRMeWkxalFJMnA2T3J5MXhFQ3M?oc=5",
-     "source": "Yahoo! Finance Canada"
-    }
-   ],
-   "flags": [
-    "TVS Motor names Aniruddha Haldar to head India 2W biz; Gaurav Gupta resigns - ET Auto"
-   ]
-  },
-  {
-   "symbol": "HAL",
-   "close": 5247.5,
-   "stop": 5164.96,
-   "target": 5742.71,
-   "score": 69,
-   "parts": [
-    100,
-    25,
-    100,
-    50
-   ],
-   "pattern": "Pullback to 50-day average",
-   "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 43, volume 1.3x its 20-day average.",
-   "verified": null,
-   "headlines": [
-    {
-     "title": "HAL Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtcVI4blhfYkxQUWtxSkNTbGFjd1hwaENrbl9UX25YbGxiN1VuM2lYN2YwLS1fNERpV1JZbjE4UTY5TnhOMGU2N1IzMVVnVEpKMmJlZmRfYlpJRVBxSVBKUl8yMnA?oc=5",
-     "source": "Equitypandit"
-    },
-    {
-     "title": "Stock Picks Today: HAL, Carlsberg India, Jindal Steel, Aegis Vopak, Coromandel International And More On Brokerages' Radar - NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQam5CVk1VQjhwbnNfTnNaUnNHZHlXc1hLMEtWaTV2b004eFlsTmlBRFJnaEY2STdfdVE3S2JPU1pRT0RfSGpCNDUyZ3FYcEtGUG1UaDR1d2pLMWYwa1gtMUtNZ0hTUnRZaUxDWjFGNWt2cFRnaTJoWXZUMTVRa1dKTExHeFk3VTZyUzdMclNRcDVOWFg4R3M4b2JhUHRJWi1oa2VXSjhtam5EYlZJd0FLdzRaeFNqeGxxYVQ1ejFINnkyalZhdFVwNWY4UnVoYTlnRFJhZ0RnOFplX1NRTEZSOWhHTU8zN0N4a0tvVklUWGppbzNqRnRpZGRJcE1pRVlzV2N0Z2VRWmlCakdaYldHQU1yLXRScXQxWkowZGZVc9IBpwJBVV95cUxPaTh2ZkJBT0hRclhvWEdhMV84MEN3SjZUZHdvZmxkdVpoVVdnQktadG0wNzZybDhtc2dWNjZYLVNjUHVuR1BQczRZcEg5Rnh1dGgtSzdnU3dkSnlKcWIzbWpYQy16U3JhUG9nU0s0V0hPTXJsRUNjRk0wVU4zWE1Yc1NSdldQWnp5U1BrN2JjVDZHaGljNkFsUmowRExuN1JWVXZiZVhVMk1nZ3ZYLUdPY0VOTFEyRGhRQllxQ21SQzVrd3kyREtUc2dHNVZuci1vbHcyMUJNS2tlQmQ2dVpXdnh1ZnlKaFVFTlNHT0F5cm13djYyN2FNRlNrVXpUXzBDQmlNUV96cTJLMFlpQUtCWDR3aGVSVHY3YUlzVjEwbl9lakViU01R?oc=5",
+     "title": "Stocks To Watch Today: Ashoka Buildcon, Mazagon Dock, Waaree Energies, State Bank of India and JK Cement - NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORWxLQm9TdnZEcWdrV0dZc2FoXzRiLTI4N3VULWwxOU9QY3NhcnhNTzJsVVVSZzJJNDlYNDdWbGY4cU9zbHJUUGZqTlh5NHM2X0RhaWZxWUVVeEFKdGoyQ3dvU080OENVeDZKZWU0SjIwSEVHLXVRZDJXeGRXb0dsU0U2d3pUcWRfWGZzaFo5SWJub2FrbGRPYjZvYk9lWmxIbVFSR09TX0JQU2ZZVTFOUWZ3S2tUUU5PaVBrMzVCM3kzeGNRSk5OdWF2QjlUT3ZBWE8xM3VuZXVIY0pi0gHkAUFVX3lxTE1ycHluenV4ODNaYjNEcDQ5cjdSZWJncmdKOC1HTF9GZmJPbk5hTzNNMjRSLTBKUC0tTnpXdDFCZUtPczhFclk3ajlBTkZ2OTl6UVV4NDU3cUw0LUJuZ0xsZUpfM0FVdGY3QXBlQTZCQXFCQnN6Z0tNN2lMSXBrcE44NFRId1VzXzVjbFJpOU42a20yWndtZFNfRGFFcGhDSzc2VWdreVBCWEczU3Q1eGgxbElRc2daVFJMNmJINkNSRy1ER1RuTjBvd1FqNVBiUU01eldqZlFUTE9JM0piSVk4MVAxbw?oc=5",
      "source": "NDTV Profit"
-    },
-    {
-     "title": "HINDUSTAN AERONAUTICS LTD Option Chain - Live HINDUSTAN AERONAUTICS LTD Option Chain Data, OI & Price - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13clBRaGE1MFN6MlQtOW84by0yaTV6a2hkWlhzZWo3SlJfU21UTnRDbU5qSHo4OVM0eDBWb1MyYlQ5aEQtbGdoQV91NlJtRFozYTBWbm1NZTlzVlNWTXU2Y19tUWpqZjdSd1E?oc=5",
-     "source": "Upstox"
     }
    ],
    "flags": []
   },
   {
    "symbol": "MOTHERSON",
-   "close": 165.24,
-   "stop": 162.17,
-   "target": 179.41,
-   "score": 65,
+   "close": 164.46,
+   "stop": 160.65,
+   "target": 177.54,
+   "score": 64,
    "parts": [
     100,
-    21,
+    18,
     100,
     38
    ],
    "pattern": "Pullback to 50-day average",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 49, volume 0.4x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 48, volume 0.3x its 20-day average.",
    "verified": null,
    "headlines": [
     {
-     "title": "Samvardhana Motherson International Limited (MOTHERSON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSjdnaWk5SjNyVWl3WjZOZXN6WGgyY2lJNUFVUTdaRW5WNUtYc1RrYXgxRkg3cGExUy1KdU1OUS1aUFlqRmliVUllb1JmRTJQSU1JcDNwWHJ5WHlY?oc=5",
-     "source": "Yahoo! Finance Canada"
+     "title": "Volume shocker: Motherson Sumi Wiring stock tanks 10%; nears 52-week low - Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzkzT3NnbDg3djJFbzQ1TktOMUNVTl9XU3ZFbVJaVUlvLU9oMTN2N2ZEbmhFVGhVR2psQklFRGdPQVFwUXVERC12WGF3ZlpBYkZ0T1BTMVU3MzUyMWRhSDU4bWFGd1YxeFNmZUxXMi00TXdia1N2dTE0WDU2T29RMDYwd2syM3JkSTNzMHMyMzNkUDVMMURNbVFQcXRlRmdmZnVfTVUwblM0S1AwQlNhenVXeFlQTkNkX2JJX2tDMDBLeUpXYUZSNi1SZUxrUzJhUHfSAdcBQVVfeXFMTjhjaXVEa2hHei00a1ozbEFkeUlSOVRoZTJGWGNTWXhtWWJTUXd2M2kxVVNMcXB0a2pNQ0JkVmQtZE5EallrX19XSjU2TkRnUzJ6SFVvMjdvZ00yTnVKWTRQSDRBb05lX09mZFN3Rk9MbFdhelprNHplZ25Vb3FxNmk3MHdkcndISWlVcGcwN0F0YnNvWU9URDYxSkdvQWNGWXpRdFduVjZqU2pGYjVVLVdndmZCWDBMUDBYODVReHhDX2c3bmVDYjVVYzIxclBrcnYwdE55eTQ?oc=5",
+     "source": "Business Standard"
     },
     {
-     "title": "MOTHERSON Outlook for the Week (December 28, 2026 \u2013 January 01, 2027) - Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVUJ6NjNNczFMQ1RrSnE2clRTOHdPeS1RRXM1U0F3UU5PbS1SU29pUUJWemdveW5KTXZoVW5peG9mdDlvV1JtR3hudEVuTHp4SEN6b3JGd2F5R2d6YWNZQUxyc2NaNGpuOHc2Tw?oc=5",
-     "source": "Equitypandit"
-    },
-    {
-     "title": "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom - Livemint",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZ2pYZTRKeEFsZ295ZWs2Vi1MY00yd202TG9ScW5PSG4zN3UtR1Atb0lfbzZpNE1pT05pUjd1UlprYkZKNjB4Ry1mYi1NX3FYZ2hFejhoUXNfMENZeGFka0psVkp5QTR2WExsaklUTXFyX01mbklaZUc4T0tqVU9Lek9wS21vUGdNa1JudjJfR09jbE1sMC1XSVZYMEtWWFhxdk51WVJ1RDMxSWpPUWs2V2tXYzNJdlNDX0hUZTVEODhiUmwzWXF0ZnhyTV94aVQ4WHV5cjBtNTBISzVpYjAtNEZUT0FvWFFXV3J3RFVGemV3LVF0aHFMSHR0X2N5ZXh5cWM5ZXVUMmVQaG85clJmODVKWdIBmAJBVV95cUxNT0RVYkxGMFYzVUQxeHcxNE9hb1NoUjRiUzRjSHg5d2FNRVpHMldPRkNTbmV6RGU0dktWSlNqVGhiUjgxc2I0amJ0elVrek9OOTZTOUx6NFNVeU5oellXWlZGM3U5R3k0azZQVFZ3YnJLaVFDWkxSaFdsS2lUdld4YW93dlZ1Z0NibmU2Q3pFVF84RjFQdXJpNmh1ODBVTVFXUFNMUWV2cy1WYW80WXUyT0pQaVpQdTNJQ2ZWN04xTWx3UUNpNTBQVjVWTWhrMURjT1FmWXIzSHFIZmIyMWEzZnozaWRJbVpRaE95cGZXcEsxSWRiRzRsbDlXS3l1YzY3SnRxU1BIMDRLeTkzbDdJX3duR0ZtWkhO?oc=5",
+     "title": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL - Livemint",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcGw5VU5Sai14ejktOHF1by1XaVdmZGZMSkJOcFVmSzRhT2N2emJfYmxiZkRyb0xZNXFDWWZiY3g0eVA3bVFqNXh2TEhfdmpuR1BjV2ttODVkME5rakM5LWItOV9lazIyazUyU1pheXA0bVV4OVI3NTduTFpEWlhRSjcyTkREOFdmWkVNZUlRcmU2dDFZWVJReWd0dHI1RVhHV0R4TDlaTXBiYnNUUWtpdDVIUmdudFJraTlwT3BrdVlXQkdscmQ2aUh5ckgxUWRpZ3JZMW9QR2ZfRHFPeDAydzI2Mk9fNzhwZmpZcUt6dDFTZXpCSk1PY3haaDbSAYICQVVfeXFMTTRkdW1OclJJazg2YVd0b08xOUZhZHIxT2U3YkVMZGpTUG92ek41enJYeGZiaF9VQlEwajY5WmR5RmV1OUkySEhSQzRLX3JTVm9lMWpNNno3T2dEVjVoc3FpcF9CTHNYVEFSWWh4cVVHSWNtV1pfQ3M1RU5RdGRmNmZrMEU3cHhMZWRvZ3dObmdzbTdSS2hYenFEMDhkRm0xZDNNRzI4U2ljMVh4SU1DTUxCWllTd1VOdVZnOFRHRkprVHo2d0gtS0dpTENVc1hvM3hkVW9uRmlZd1BfZnlqcm9FTFRvdHdwdlJxS0lTX1M5dkUtOWljTjFVWEJ3WjRYdElR?oc=5",
      "source": "Livemint"
+    },
+    {
+     "title": "Samvardhana Motherson Share Price Today and Sector View - Univest",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2RDWXhLVHpaTnYxWjh2WDFLNjkta3ZyMmZJZzhENi1KZXRZNTFzd0pGLTBjS0x3cnFNNGxMOHYxVE1yUGY2Y280enFLT1M5bXd6d1M0aWFRRHJocmxtckFwR3NpQkZEd0lnY21mVUNaaFhheWtQZjdvWi0xTlc4UEdfQkJUQjYzcEhrUTN6b2Nsc3hGbkJtb3RWZ2Y?oc=5",
+     "source": "Univest"
     }
    ],
    "flags": []
   },
   {
-   "symbol": "ICICIBANK",
-   "close": 1612.0,
-   "stop": 1598.08,
-   "target": 1695.51,
+   "symbol": "APOLLOHOSP",
+   "close": 9618.0,
+   "stop": 9373.5,
+   "target": 10154.25,
    "score": 64,
    "parts": [
     100,
-    22,
-    100,
-    35
+    45,
+    60,
+    50
    ],
-   "pattern": "Pullback to 50-day average",
+   "pattern": "Near 20-day high",
    "timeframe": "2-4 weeks",
-   "why": "Above 50 and 200-day averages, RSI 48, volume 0.9x its 20-day average.",
+   "why": "Above 50 and 200-day averages, RSI 64, volume 0.7x its 20-day average.",
    "verified": true,
    "headlines": [
     {
-     "title": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart - Upstox",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZWlLb1o0emplRlRyWWY3MnhuaG1TMzVobHB2ZVk4NGc5aTFkb3FrX2Q4ZjZaanV6V2oySlFPTlZZa05qUnNicW9pNktGdnlxU1BvalA3VjJVUlBqaUtSSmdaMA?oc=5",
+     "title": "Apollo Hospitals Share Price - Live NSE: APOLLOHOSP Stock Price & Chart - Upstox",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tOGU1TFY5eEZXQ0hKeFR0MUNSYkdVX0VGLXhlSHFtNzRZd1UyTHVQNUI5cmI4cjFOdFMtTlNsd2h4WUFEak1BTTRWZ3V5Ymt6d1pqRVlKR212TDJWN2VFWi1rSzE0andENTNsMldmVFU?oc=5",
      "source": "Upstox"
-    },
-    {
-     "title": "ICICI Bank's \u20b9229 crore GST demand upheld, \u20b923 crore penalty imposed over minimum balance services - CNBC TV18",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUkc2X2kxVVVrMFkxMWpOX09HNmVnRlM3LWducmEwWUtFall6OU9VVzN0eVYwbDdlckNFYzVmYjE0dE84MklQbDBBeU41UHhiaVBKZ2dXOFd4WHAzdms4WDlmbTY2MzRaZDVXU3NRd01zRUNMdWNwSEJxOUt4Mkw2RS1oYmxqYXMyeUxva3g4eGNrVnJYdEk2dDBoa0txQUFnZjZtb1VKYWc4SmdMZWxXSlF0YjVPU1pzaU5SbmVjd1J6MXZxbVVWdVNkQjVpbUxUSUxad0VfWk5aNXNPX1R6c05MWC12R1Vm0gHuAUFVX3lxTE1rTnM4a3hUeVc4bzNxbWxpcldNR1VDTjJrcUszTHc4YS01R0tBbUFvLTR0ZVFkZ1FSTGNJTXpjOFljSUVYTFVuT2lxWEhEY0FxNjAwWHhfNngxbXRrUHh2NXlYRU5ycWJySnJqUGtheW84ZXI1a1ZkZThqWmVQRnVDMG01QjVGaVhScmVEeUVWcEpWamkweENCS3U4UjhhVURxSklXaXlEaWEyZ01WZ1podHJGSWlKcnlMTGJpREI4eHRnRzhyekhIZkk5R0pJYnQzQllUcjNDMkMzc2VObHZWZFFwOWlQQ0pOcjZfU1E?oc=5",
-     "source": "CNBC TV18"
-    },
-    {
-     "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Australia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBycjJoaWZYcFpPNENJMTcwWG5ieml6eFJWaThPdjJJWFZkenFTaFJ5Y3RlbVl5aEVGcFd4WjRjUF95NVlIX2FqZndjd2c4SHVx?oc=5",
-     "source": "Yahoo Finance Australia"
     }
    ],
-   "flags": [
-    "ICICI Bank's \u20b9229 crore GST demand upheld, \u20b923 crore penalty imposed over minimum balance services - CNBC TV18"
-   ]
+   "flags": []
+  },
+  {
+   "symbol": "TITAN",
+   "close": 4721.0,
+   "stop": 4628.0,
+   "target": 5014.68,
+   "score": 61,
+   "parts": [
+    100,
+    19,
+    100,
+    26
+   ],
+   "pattern": "Pullback to 50-day average",
+   "timeframe": "2-4 weeks",
+   "why": "Above 50 and 200-day averages, RSI 48, volume 0.6x its 20-day average.",
+   "verified": true,
+   "headlines": [
+    {
+     "title": "Kalyan Jewellers Share Price Falls Nearly 4%, Titan Slips Over 2% as Gold Stocks Face Selling Pressure - Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUXRDcl9fMWdudG9kTTR3Qk1xVE16MnFaYXN1RWRQZ0xvVmlvampLOS1sOHlvVXB5c2Q3Z19zWFM3U2tiZHlNOWY2bzlQYzE1T0hSa0pTTDRoZ1N4UnFORG92YlRhSjRja2Z5Qk5QUTVxUldvMmJ0czZ1aElXR1R5ejVobmltM0tOLTdfM2NvTloxVjVURzJ4d3pDNjh4cDhtWGJEMld3R0oxUGoxVHVMdlFSRkZESTdWdm9GUUJLc2hrUDlFWjM0TEN2TGpiWDRRbnB3UGlVamEtN0oyMUVoeURjYjdfdkpL?oc=5",
+     "source": "Kotak Neo"
+    },
+    {
+     "title": "Titan Company - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4% - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPM1ZpbE4xZ2ZiUUVkVTd0ak80TzNDbWxibmhaU3UzSUVjTFJaVF9WdWZnTHg0TWFub05fLWZPdnh2ZU53YVBaVEo3YkJ2eVZkbHJHOWdqMDdWdUplMkc1aVRDTFNJV2l4Qmh1NjlQRG1LNnRDOEthaGRoNjZDZWtueHF2ck9jb0RiRjZreEdwQnRyeURPU2RyYU53SjVpbHRudDFHVkRkd1RkQ0dfSjZqSkdPWmRIc3BBSTktVEk2enJnTnlvcWRIWXQ1OVFqOGZjQmJwVXN0UEhJMzRSYXE4MS0xZzhGcGhNRi1Fd1NOUU1SMk0tYmstR3MxS1IwUmdMSlgwSmpldw?oc=5",
+     "source": "The Economic Times"
+    },
+    {
+     "title": "Kalyan, Titan, other gold jewellery stocks decline up to 4% on rate hike concerns - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZWpQUl9selN6a2pybmYwSFZiY0dRUUF2TVdpSGtaOXIySi1yR0g0OWVFSWpUS3dUb2E2VE9kTUVaTC0wNFo5bV9USVd0Y1VZMm9QRjFFZjV5ZE8xQmJRdUtwQkctUkJadFdNTDNfdWM3blJueFdkQjZjeWdrVUVTUl9yYlVHdUJQVGcwVkVMc0drQ1lEUFh4TDFpTmFrVTNBSkxaVE5iZmZnWDh5d0hwZWM3SjRVNzVNTklzRjNoVjJsNFA3TlF4UlFrXzNnZEx4Y2h3TV84d3k?oc=5",
+     "source": "TradingView"
+    }
+   ],
+   "flags": []
   }
  ],
  "etf": [
   {
    "symbol": "BANKBEES",
-   "close": 648.33,
+   "close": 650.86,
    "stop": 640.72,
-   "target": 677.88,
-   "score": 71,
+   "target": 680.56,
+   "score": 68,
    "parts": [
     100,
-    33,
-    100,
+    25,
+    96,
     50
    ],
    "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 49.",
+   "why": "Uptrend, above both averages, RSI 51.",
    "verified": true
   },
   {
    "symbol": "NIFTYBEES",
-   "close": 285.99,
-   "stop": 284.35,
-   "target": 295.85,
-   "score": 69,
+   "close": 288.06,
+   "stop": 284.95,
+   "target": 298.04,
+   "score": 67,
    "parts": [
     100,
-    27,
+    18,
     100,
     50
    ],
    "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Uptrend, above both averages, RSI 41.",
+   "why": "Uptrend, above both averages, RSI 47.",
    "verified": true
   },
   {
    "symbol": "JUNIORBEES",
-   "close": 767.67,
-   "stop": 761.83,
-   "target": 802.72,
-   "score": 55,
+   "close": 774.79,
+   "stop": 764.4,
+   "target": 809.84,
+   "score": 66,
    "parts": [
-    60,
-    9,
+    100,
+    12,
     100,
     50
    ],
-   "pattern": "Pullback inside a long-term uptrend",
+   "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Pullback inside a long-term uptrend, RSI 35.",
+   "why": "Uptrend, above both averages, RSI 43.",
    "verified": true
   },
   {
    "symbol": "PSUBNKBEES",
-   "close": 101.02,
-   "stop": 99.62,
-   "target": 109.42,
-   "score": 53,
+   "close": 101.78,
+   "stop": 100.0,
+   "target": 110.64,
+   "score": 65,
    "parts": [
-    60,
-    3,
+    100,
+    9,
     100,
     50
    ],
-   "pattern": "Pullback inside a long-term uptrend",
+   "pattern": "Uptrend, above both averages",
    "timeframe": "1-3 months",
-   "why": "Pullback inside a long-term uptrend, RSI 41.",
+   "why": "Uptrend, above both averages, RSI 44.",
    "verified": true
   },
   {
-   "symbol": "ITBEES",
-   "close": 35.6,
-   "stop": 34.47,
-   "target": 38.39,
-   "score": 48,
+   "symbol": "GOLDBEES",
+   "close": 101.44,
+   "stop": 100.83,
+   "target": 105.1,
+   "score": 50,
    "parts": [
-    60,
-    10,
-    74,
+    0,
+    50,
+    100,
     50
    ],
-   "pattern": "Pullback inside a long-term uptrend",
+   "pattern": "Weak trend, below 200-day average",
    "timeframe": "1-3 months",
-   "why": "Pullback inside a long-term uptrend, RSI 44.",
+   "why": "Weak trend, below 200-day average, RSI 39.",
    "verified": true
   }
  ],
  "long": [
   {
    "symbol": "ETERNAL",
-   "close": 413.5,
-   "stop": 339.07,
-   "target": 537.55,
+   "close": 417.0,
+   "stop": 341.94,
+   "target": 542.1,
    "score": 76,
    "parts": [
     100,
@@ -458,14 +409,31 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 59% in 6 months, above its 200-day average, worst fall 11%, volatility 29%. Fundamentals not checked.",
+   "why": "Up 58% in 6 months, above its 200-day average, worst fall 11%, volatility 29%. Fundamentals not checked.",
+   "verified": true
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "close": 521.7,
+   "stop": 427.79,
+   "target": 678.21,
+   "score": 74,
+   "parts": [
+    100,
+    80,
+    64,
+    50
+   ],
+   "pattern": "Steady uptrend, shallow pullbacks",
+   "timeframe": "1-3 years",
+   "why": "Up 33% in 6 months, above its 200-day average, worst fall 10%, volatility 23%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "LAURUSLABS",
-   "close": 2631.3,
-   "stop": 2157.67,
-   "target": 3420.69,
+   "close": 2687.0,
+   "stop": 2203.34,
+   "target": 3493.1,
    "score": 74,
    "parts": [
     100,
@@ -475,14 +443,14 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 75% in 6 months, above its 200-day average, worst fall 10%, volatility 38%. Fundamentals not checked.",
+   "why": "Up 77% in 6 months, above its 200-day average, worst fall 10%, volatility 38%. Fundamentals not checked.",
    "verified": null
   },
   {
    "symbol": "COFORGE",
-   "close": 2291.0,
-   "stop": 1878.62,
-   "target": 2978.3,
+   "close": 2290.0,
+   "stop": 1877.8,
+   "target": 2977.0,
    "score": 73,
    "parts": [
     100,
@@ -492,14 +460,14 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 54% in 6 months, above its 200-day average, worst fall 15%, volatility 37%. Fundamentals not checked.",
+   "why": "Up 56% in 6 months, above its 200-day average, worst fall 15%, volatility 37%. Fundamentals not checked.",
    "verified": true
   },
   {
    "symbol": "PAYTM",
-   "close": 1700.0,
-   "stop": 1394.0,
-   "target": 2210.0,
+   "close": 1695.8,
+   "stop": 1390.56,
+   "target": 2204.54,
    "score": 71,
    "parts": [
     100,
@@ -509,35 +477,35 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 50% in 6 months, above its 200-day average, worst fall 17%, volatility 43%. Fundamentals not checked.",
+   "why": "Up 49% in 6 months, above its 200-day average, worst fall 17%, volatility 43%. Fundamentals not checked.",
    "verified": true
   },
   {
-   "symbol": "KOTAKBANK",
-   "close": 506.3,
-   "stop": 415.17,
-   "target": 658.19,
-   "score": 70,
+   "symbol": "HAL",
+   "close": 5433.0,
+   "stop": 4515.35,
+   "target": 7062.9,
+   "score": 69,
    "parts": [
     100,
-    67,
-    64,
+    71,
+    56,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 28% in 6 months, above its 200-day average, worst fall 10%, volatility 22%. Fundamentals not checked.",
-   "verified": true
+   "why": "Up 24% in 6 months, above its 200-day average, worst fall 13%, volatility 26%. Fundamentals not checked.",
+   "verified": null
   },
   {
    "symbol": "PNB",
-   "close": 144.3,
-   "stop": 118.33,
-   "target": 186.7,
-   "score": 68,
+   "close": 143.55,
+   "stop": 117.71,
+   "target": 186.62,
+   "score": 69,
    "parts": [
     100,
-    68,
+    73,
     53,
     50
    ],
@@ -547,61 +515,44 @@
    "verified": true
   },
   {
-   "symbol": "GROWW",
-   "close": 253.88,
-   "stop": 208.18,
-   "target": 330.04,
-   "score": 67,
-   "parts": [
-    100,
-    79,
-    39,
-    50
-   ],
-   "pattern": "Steady uptrend, shallow pullbacks",
-   "timeframe": "1-3 years",
-   "why": "Up 25% in 6 months, above its 200-day average, worst fall 19%, volatility 34%. Fundamentals not checked.",
-   "verified": null
-  },
-  {
-   "symbol": "HAL",
-   "close": 5247.5,
-   "stop": 4508.35,
-   "target": 6821.75,
-   "score": 66,
-   "parts": [
-    100,
-    58,
-    56,
-    50
-   ],
-   "pattern": "Steady uptrend, shallow pullbacks",
-   "timeframe": "1-3 years",
-   "why": "Up 21% in 6 months, above its 200-day average, worst fall 13%, volatility 25%. Fundamentals not checked.",
-   "verified": null
-  },
-  {
    "symbol": "MCX",
-   "close": 3809.8,
-   "stop": 3124.04,
-   "target": 4952.74,
-   "score": 66,
+   "close": 3908.5,
+   "stop": 3204.97,
+   "target": 5081.05,
+   "score": 68,
    "parts": [
     100,
-    87,
+    97,
     26,
     50
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 31% in 6 months, above its 200-day average, worst fall 24%, volatility 39%. Fundamentals not checked.",
+   "why": "Up 38% in 6 months, above its 200-day average, worst fall 24%, volatility 39%. Fundamentals not checked.",
+   "verified": null
+  },
+  {
+   "symbol": "GROWW",
+   "close": 249.0,
+   "stop": 204.18,
+   "target": 323.7,
+   "score": 66,
+   "parts": [
+    100,
+    74,
+    39,
+    50
+   ],
+   "pattern": "Steady uptrend, shallow pullbacks",
+   "timeframe": "1-3 years",
+   "why": "Up 23% in 6 months, above its 200-day average, worst fall 19%, volatility 34%. Fundamentals not checked.",
    "verified": null
   },
   {
    "symbol": "PERSISTENT",
-   "close": 6139.0,
-   "stop": 5253.9,
-   "target": 7980.7,
+   "close": 6136.0,
+   "stop": 5260.47,
+   "target": 7969.2,
    "score": 66,
    "parts": [
     100,
@@ -611,17 +562,18 @@
    ],
    "pattern": "Steady uptrend, shallow pullbacks",
    "timeframe": "1-3 years",
-   "why": "Up 43% in 6 months, above its 200-day average, worst fall 22%, volatility 30%. Fundamentals not checked.",
+   "why": "Up 42% in 6 months, above its 200-day average, worst fall 22%, volatility 30%. Fundamentals not checked.",
    "verified": true
   }
  ],
  "notes": [
-  "Checked against BSE: 18 match, 7 not tagged, 0 removed.",
-  "Kept without tag: HAL on 30 Dec: NSE 5247.50 vs BSE 5350.00, 2.0% apart",
-  "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart",
+  "Checked against BSE: 19 match, 5 not tagged, 1 removed.",
+  "Removed: GRASIM on 30 Dec: NSE 3176.00 vs BSE 3088.50, 2.8% apart",
+  "Kept without tag: MOTHERSON on 29 Dec: NSE 166.50 vs BSE 169.00, 1.5% apart",
   "Kept without tag: LAURUSLABS on 30 Dec: NSE 2631.30 vs BSE 2671.00, 1.5% apart",
-  "Kept without tag: GROWW on 30 Dec: NSE 253.88 vs BSE 250.00, 1.5% apart",
+  "Kept without tag: HAL on 30 Dec: NSE 5247.50 vs BSE 5350.00, 2.0% apart",
   "Kept without tag: MCX on 30 Dec: NSE 3809.80 vs BSE 3868.00, 1.5% apart",
-  "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+  "Kept without tag: GROWW on 30 Dec: NSE 253.88 vs BSE 250.00, 1.5% apart",
+  "News: headlines found for 9 of 9 picks (simple keyword check, not a full reading)."
  ]
 }

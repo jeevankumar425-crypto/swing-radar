@@ -1,5 +1,83 @@
 [
  {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "New pick",
+  "m": "INDIGO entered your swing picks (score 68, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "New pick",
+  "m": "ITC entered your swing picks (score 67, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "New pick",
+  "m": "SBIN entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "New pick",
+  "m": "APOLLOHOSP entered your swing picks (score 64, Near 20-day high)."
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "New pick",
+  "m": "TITAN entered your swing picks (score 61, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Checked against BSE: 19 match, 5 not tagged, 1 removed."
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Removed: GRASIM on 30 Dec: NSE 3176.00 vs BSE 3088.50, 2.8% apart"
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Kept without tag: MOTHERSON on 29 Dec: NSE 166.50 vs BSE 169.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Kept without tag: LAURUSLABS on 30 Dec: NSE 2631.30 vs BSE 2671.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Kept without tag: HAL on 30 Dec: NSE 5247.50 vs BSE 5350.00, 2.0% apart"
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Kept without tag: MCX on 30 Dec: NSE 3809.80 vs BSE 3868.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "Data check",
+  "m": "Kept without tag: GROWW on 30 Dec: NSE 253.88 vs BSE 250.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-01T01:51+05:30",
+  "d": "2026-12-31",
+  "k": "News",
+  "m": "News: headlines found for 9 of 9 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2026-12-31T05:04+05:30",
   "d": "2026-12-30",
   "k": "New pick",
@@ -160,83 +238,5 @@
   "d": "2026-12-28",
   "k": "New pick",
   "m": "PERSISTENT entered your swing picks (score 63, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "New pick",
-  "m": "MARICO entered your swing picks (score 62, Near 20-day high)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "New pick",
-  "m": "EICHERMOT entered your swing picks (score 60, Near 20-day high)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "New pick",
-  "m": "MAXHEALTH entered your swing picks (score 53, Near 20-day high)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "Data check",
-  "m": "Checked against BSE: 23 match, 2 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "Data check",
-  "m": "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart"
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "Data check",
-  "m": "Kept without tag: MAXHEALTH on 22 Dec: NSE 1130.00 vs BSE 1116.00, 1.2% apart"
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-25T00:50+05:30",
-  "d": "2026-12-24",
-  "k": "New pick",
-  "m": "ETERNAL entered your swing picks (score 63, Near 20-day high)."
- },
- {
-  "t": "2026-12-25T00:50+05:30",
-  "d": "2026-12-24",
-  "k": "Warning",
-  "m": "ETERNAL: Sriharsha Majety\u2019s Eternal challenge: can he arrest Swiggy\u2019s slide? - Livemint"
- },
- {
-  "t": "2026-12-25T00:50+05:30",
-  "d": "2026-12-24",
-  "k": "New pick",
-  "m": "TITAN entered your swing picks (score 62, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-25T00:50+05:30",
-  "d": "2026-12-24",
-  "k": "New pick",
-  "m": "BAJFINANCE entered your swing picks (score 61, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-25T00:50+05:30",
-  "d": "2026-12-24",
-  "k": "New pick",
-  "m": "HDFCAMC entered your swing picks (score 59, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-25T00:50+05:30",
-  "d": "2026-12-24",
-  "k": "New pick",
-  "m": "HINDPETRO entered your swing picks (score 55, Near 20-day high)."
  }
 ]
