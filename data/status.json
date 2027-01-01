@@ -1,16 +1,14 @@
 {
  "ok": true,
- "time": "2027-01-01T02:59+05:30",
- "asof": "2026-12-31",
+ "time": "2027-01-02T02:08+05:30",
+ "asof": "2027-01-01",
  "notes": [
-  "Checked against BSE: 19 match, 5 not tagged, 1 removed.",
-  "Removed: GRASIM on 30 Dec: NSE 3176.00 vs BSE 3088.50, 2.8% apart",
-  "Kept without tag: MOTHERSON on 29 Dec: NSE 166.50 vs BSE 169.00, 1.5% apart",
+  "Checked against BSE: 21 match, 4 not tagged, 0 removed.",
   "Kept without tag: LAURUSLABS on 30 Dec: NSE 2631.30 vs BSE 2671.00, 1.5% apart",
   "Kept without tag: HAL on 30 Dec: NSE 5247.50 vs BSE 5350.00, 2.0% apart",
   "Kept without tag: MCX on 30 Dec: NSE 3809.80 vs BSE 3868.00, 1.5% apart",
   "Kept without tag: GROWW on 30 Dec: NSE 253.88 vs BSE 250.00, 1.5% apart",
-  "News: headlines found for 9 of 9 picks (simple keyword check, not a full reading)."
+  "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
  ],
  "error": null
 }

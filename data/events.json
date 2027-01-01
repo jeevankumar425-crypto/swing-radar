@@ -1,5 +1,71 @@
 [
  {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "New pick",
+  "m": "IOC entered your swing picks (score 78, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "New pick",
+  "m": "HINDPETRO entered your swing picks (score 71, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "New pick",
+  "m": "CIPLA entered your swing picks (score 67, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "New pick",
+  "m": "BHEL entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "New pick",
+  "m": "PNB entered your swing picks (score 66, Pullback to 50-day average)."
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "Data check",
+  "m": "Checked against BSE: 21 match, 4 not tagged, 0 removed."
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "Data check",
+  "m": "Kept without tag: LAURUSLABS on 30 Dec: NSE 2631.30 vs BSE 2671.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "Data check",
+  "m": "Kept without tag: HAL on 30 Dec: NSE 5247.50 vs BSE 5350.00, 2.0% apart"
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "Data check",
+  "m": "Kept without tag: MCX on 30 Dec: NSE 3809.80 vs BSE 3868.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "Data check",
+  "m": "Kept without tag: GROWW on 30 Dec: NSE 253.88 vs BSE 250.00, 1.5% apart"
+ },
+ {
+  "t": "2027-01-02T02:08+05:30",
+  "d": "2027-01-01",
+  "k": "News",
+  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
+ },
+ {
   "t": "2027-01-01T01:51+05:30",
   "d": "2026-12-31",
   "k": "New pick",
@@ -172,71 +238,5 @@
   "d": "2026-12-30",
   "k": "News",
   "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "New pick",
-  "m": "PNB entered your swing picks (score 67, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "New pick",
-  "m": "SBIN entered your swing picks (score 66, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "New pick",
-  "m": "CUPID entered your swing picks (score 62, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "New pick",
-  "m": "BHEL entered your swing picks (score 58, Near 20-day high)."
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "Data check",
-  "m": "Checked against BSE: 24 match, 1 not tagged, 0 removed."
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "Data check",
-  "m": "Kept without tag: MOTHERSON on 23 Dec: NSE 165.60 vs BSE 163.00, 1.6% apart"
- },
- {
-  "t": "2026-12-30T02:05+05:30",
-  "d": "2026-12-29",
-  "k": "News",
-  "m": "News: headlines found for 10 of 10 picks (simple keyword check, not a full reading)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "New pick",
-  "m": "SOLARINDS entered your swing picks (score 68, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "New pick",
-  "m": "DRREDDY entered your swing picks (score 64, Pullback to 50-day average)."
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "Warning",
-  "m": "DRREDDY: Erez Israeli resigns as CEO of Dr Reddy\u2019s Laboratories - Exchange4Media"
- },
- {
-  "t": "2026-12-29T04:38+05:30",
-  "d": "2026-12-28",
-  "k": "New pick",
-  "m": "PERSISTENT entered your swing picks (score 63, Pullback to 50-day average)."
  }
 ]
